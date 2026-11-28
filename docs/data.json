@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28 13:35 EST",
+ "updated_at": "2026-11-28 14:29 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2420,23 +2420,23 @@
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": null,
-     "active_devices_latest": null,
-     "avg_daily_active_devices": null,
-     "avg_session_sec": null,
+     "sessions_7d": 11,
+     "active_devices_latest": 1,
+     "avg_daily_active_devices": 1.0,
+     "avg_session_sec": 49.0,
      "retention": null,
      "deletions_7d": 4,
      "installs_7d": 66,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 4343,
+      "impressions": 4375,
       "page_views": 73,
       "product_page_views": 70,
       "taps": 50,
       "downloads": 29,
       "first_time_downloads": 28,
       "redownloads": 1,
-      "impression_to_page_view_pct": 1.68,
+      "impression_to_page_view_pct": 1.67,
       "page_view_to_download_pct": 38.36
      },
      "daily": [
@@ -2502,9 +2502,9 @@
       },
       {
        "date": "2026-11-25",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
+       "sessions": 11,
+       "active_devices": 1,
+       "avg_session_sec": 49.0,
        "deletions": 0,
        "installs": 17,
        "crashes": null,
@@ -2538,9 +2538,9 @@
        "deletions": 1,
        "installs": 17,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 32,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2578,10 +2578,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "sessions: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/9e6689d9-c48d-4bc1-a7db-7b937c001e7d/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -2610,15 +2607,15 @@
      "installs_7d": 183,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 7728,
-      "page_views": 262,
-      "product_page_views": 256,
-      "taps": 127,
+      "impressions": 7790,
+      "page_views": 272,
+      "product_page_views": 266,
+      "taps": 130,
       "downloads": 74,
       "first_time_downloads": 73,
       "redownloads": 1,
-      "impression_to_page_view_pct": 3.39,
-      "page_view_to_download_pct": 27.86
+      "impression_to_page_view_pct": 3.49,
+      "page_view_to_download_pct": 26.84
      },
      "daily": [
       {
@@ -2719,9 +2716,9 @@
        "deletions": 0,
        "installs": 15,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 62,
+       "page_views": 10,
+       "product_page_views": 10,
        "downloads": 2,
        "first_time_downloads": 2,
        "opt_in_rate_pct": null
@@ -2782,7 +2779,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-11-28 13:35 EST",
+   "generated_at": "2026-11-28 14:29 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
