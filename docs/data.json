@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 13:27 EST",
+ "updated_at": "2026-11-29 14:27 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2454,7 +2454,7 @@
      "installs_7d": 89,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 3673,
+      "impressions": 3684,
       "page_views": 60,
       "product_page_views": 58,
       "taps": 45,
@@ -2563,9 +2563,9 @@
        "deletions": 0,
        "installs": 23,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 11,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2632,15 +2632,15 @@
      "installs_7d": 162,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 4262,
-      "page_views": 184,
-      "product_page_views": 179,
-      "taps": 91,
+      "impressions": 4296,
+      "page_views": 192,
+      "product_page_views": 187,
+      "taps": 98,
       "downloads": 59,
       "first_time_downloads": 58,
       "redownloads": 1,
-      "impression_to_page_view_pct": 4.32,
-      "page_view_to_download_pct": 31.52
+      "impression_to_page_view_pct": 4.47,
+      "page_view_to_download_pct": 30.21
      },
      "daily": [
       {
@@ -2741,9 +2741,9 @@
        "deletions": 3,
        "installs": 5,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 34,
+       "page_views": 8,
+       "product_page_views": 8,
        "downloads": 4,
        "first_time_downloads": 4,
        "opt_in_rate_pct": null
@@ -2804,7 +2804,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-11-29 13:27 EST",
+   "generated_at": "2026-11-29 14:27 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
