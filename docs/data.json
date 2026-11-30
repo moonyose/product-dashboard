@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 22:26 EST",
+ "updated_at": "2026-11-30 07:49 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -44,8 +44,8 @@
    "reach": 1464,
    "cpm": "17.00578",
    "frequency": "1.772541",
-   "date_start": "2023-10-29",
-   "date_stop": "2026-11-29",
+   "date_start": "2023-10-30",
+   "date_stop": "2026-11-30",
    "link_clicks": 13,
    "all_clicks": 19,
    "link_ctr": 0.501,
@@ -338,7 +338,7 @@
   "reports": {
    "range": [
     "2026-10-11",
-    "2026-11-28"
+    "2026-11-29"
    ],
    "dates": [
     "2026-10-11",
@@ -389,7 +389,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ],
    "sales_status": {
     "2026-10-11": "ok",
@@ -440,7 +441,8 @@
     "2026-11-25": "ok",
     "2026-11-26": "ok",
     "2026-11-27": "ok",
-    "2026-11-28": "ok"
+    "2026-11-28": "ok",
+    "2026-11-29": "pending"
    },
    "event_report_days": [
     "2026-10-12",
@@ -487,7 +489,9 @@
     "2026-11-27",
     "2026-11-28"
    ],
-   "pending_days": [],
+   "pending_days": [
+    "2026-11-29"
+   ],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -540,7 +544,8 @@
       3,
       0,
       0,
-      0
+      0,
+      null
      ],
      "redownloads": [
       0,
@@ -591,7 +596,8 @@
       0,
       0,
       0,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -642,7 +648,8 @@
       9,
       40,
       132,
-      15
+      15,
+      null
      ],
      "launch": "2026-10-11",
      "total_first_time": 289,
@@ -699,7 +706,8 @@
       10,
       1,
       3,
-      4
+      4,
+      null
      ],
      "redownloads": [
       0,
@@ -750,7 +758,8 @@
       0,
       1,
       2,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -801,7 +810,8 @@
       83,
       37,
       9,
-      4
+      4,
+      null
      ],
      "launch": "2026-10-16",
      "total_first_time": 402,
@@ -2240,7 +2250,7 @@
      "expected_in_reports": "2026-12-01",
      "price_usd": 4.99,
      "price_local": null,
-     "status": "in trial"
+     "status": "due / awaiting report"
     },
     {
      "start": "2026-11-24",
@@ -2319,13 +2329,13 @@
     }
    ],
    "next_conversion": {
-    "start": "2026-11-20",
+    "start": "2026-11-22",
     "app": "StrideLab",
-    "product": "StrideLab Pro Monthly",
+    "product": "StrideLab Pro Yearly",
     "type": "intro trial",
     "count": 1,
-    "expected_first_charge": "2026-11-27",
-    "expected_in_reports": "2026-11-28",
+    "expected_first_charge": "2026-11-29",
+    "expected_in_reports": "2026-11-30",
     "trial_length": "7 Days"
    },
    "subscriptions": {
@@ -2367,11 +2377,11 @@
     }
    },
    "stats": {
-    "days": 49,
-    "requests": 0,
+    "days": 50,
+    "requests": 2,
     "cache_hits": 98,
-    "seconds": 0.01,
-    "latest_requested": "2026-11-28"
+    "seconds": 1.2,
+    "latest_requested": "2026-11-29"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
   },
@@ -2440,8 +2450,8 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-11-22",
-      "end": "2026-11-28",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
       "days": 7
      },
      "opt_in_rate_pct": null,
@@ -2451,35 +2461,20 @@
      "avg_session_sec": 45.5,
      "retention": null,
      "deletions_7d": 4,
-     "installs_7d": 89,
+     "installs_7d": 99,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 3684,
-      "page_views": 60,
-      "product_page_views": 58,
-      "taps": 45,
-      "downloads": 26,
-      "first_time_downloads": 25,
+      "impressions": 2718,
+      "page_views": 44,
+      "product_page_views": 43,
+      "taps": 30,
+      "downloads": 18,
+      "first_time_downloads": 17,
       "redownloads": 1,
-      "impression_to_page_view_pct": 1.63,
-      "page_view_to_download_pct": 41.67
+      "impression_to_page_view_pct": 1.62,
+      "page_view_to_download_pct": 38.64
      },
      "daily": [
-      {
-       "date": "2026-11-22",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": 966,
-       "page_views": 16,
-       "product_page_views": 15,
-       "downloads": 8,
-       "first_time_downloads": 8,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-11-23",
        "sessions": null,
@@ -2569,6 +2564,21 @@
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-11-29",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": 0,
+       "installs": 10,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
+       "opt_in_rate_pct": null
       }
      ],
      "reports_found": [
@@ -2614,50 +2624,35 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-11-22",
-      "end": "2026-11-28",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
       "days": 7
      },
      "opt_in_rate_pct": 41.2,
-     "sessions_7d": 90,
+     "sessions_7d": 76,
      "active_devices_latest": 1,
      "avg_daily_active_devices": 1.2,
-     "avg_session_sec": 71.6,
+     "avg_session_sec": 77.7,
      "retention": {
       "day1_pct": 20.7,
       "day7_pct": 19.6,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": 17,
-     "installs_7d": 162,
+     "deletions_7d": 15,
+     "installs_7d": 142,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 4296,
-      "page_views": 192,
-      "product_page_views": 187,
-      "taps": 98,
-      "downloads": 59,
-      "first_time_downloads": 58,
+      "impressions": 3497,
+      "page_views": 162,
+      "product_page_views": 157,
+      "taps": 85,
+      "downloads": 52,
+      "first_time_downloads": 51,
       "redownloads": 1,
-      "impression_to_page_view_pct": 4.47,
-      "page_view_to_download_pct": 30.21
+      "impression_to_page_view_pct": 4.63,
+      "page_view_to_download_pct": 31.48
      },
      "daily": [
-      {
-       "date": "2026-11-22",
-       "sessions": 15,
-       "active_devices": 1,
-       "avg_session_sec": 37.0,
-       "deletions": 3,
-       "installs": 24,
-       "crashes": null,
-       "impressions": 799,
-       "page_views": 30,
-       "product_page_views": 30,
-       "downloads": 10,
-       "first_time_downloads": 10,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-11-23",
        "sessions": 20,
@@ -2735,9 +2730,9 @@
       },
       {
        "date": "2026-11-28",
-       "sessions": 11,
+       "sessions": 12,
        "active_devices": 1,
-       "avg_session_sec": 55.1,
+       "avg_session_sec": 52.0,
        "deletions": 3,
        "installs": 5,
        "crashes": null,
@@ -2746,6 +2741,21 @@
        "product_page_views": 8,
        "downloads": 4,
        "first_time_downloads": 4,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-11-29",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": 1,
+       "installs": 4,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 3,
+       "first_time_downloads": 3,
        "opt_in_rate_pct": null
       }
      ],
@@ -2804,7 +2814,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-11-29 22:26 EST",
+   "generated_at": "2026-11-30 07:50 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
