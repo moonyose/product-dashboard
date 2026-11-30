@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 10:35 EST",
+ "updated_at": "2026-11-30 11:32 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -487,11 +487,10 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
-   ],
-   "pending_days": [
+    "2026-11-28",
     "2026-11-29"
    ],
+   "pending_days": [],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -2219,13 +2218,21 @@
       "US": 1
      },
      "conversions": 0,
-     "cancellations": 0,
-     "events": [],
+     "cancellations": 1,
+     "events": [
+      {
+       "report_date": "2026-11-29",
+       "event_date": "2026-11-29",
+       "event": "Cancel",
+       "quantity": 1,
+       "country": "US"
+      }
+     ],
      "expected_first_charge": "2026-11-29",
      "expected_in_reports": "2026-11-30",
      "price_usd": 39.99,
      "price_local": null,
-     "status": "due / awaiting report"
+     "status": "cancelled"
     },
     {
      "start": "2026-11-23",
@@ -2329,13 +2336,13 @@
     }
    ],
    "next_conversion": {
-    "start": "2026-11-22",
+    "start": "2026-11-23",
     "app": "StrideLab",
-    "product": "StrideLab Pro Yearly",
+    "product": "StrideLab Pro Monthly",
     "type": "intro trial",
     "count": 1,
-    "expected_first_charge": "2026-11-29",
-    "expected_in_reports": "2026-11-30",
+    "expected_first_charge": "2026-11-30",
+    "expected_in_reports": "2026-12-01",
     "trial_length": "7 Days"
    },
    "subscriptions": {
@@ -2380,7 +2387,7 @@
     "days": 50,
     "requests": 1,
     "cache_hits": 99,
-    "seconds": 0.58,
+    "seconds": 0.69,
     "latest_requested": "2026-11-29"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2814,7 +2821,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-11-30 10:35 EST",
+   "generated_at": "2026-11-30 11:32 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
