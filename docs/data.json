@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 12:52 EST",
+ "updated_at": "2026-11-30 13:26 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2387,7 +2387,7 @@
     "days": 50,
     "requests": 0,
     "cache_hits": 100,
-    "seconds": 0.04,
+    "seconds": 0.02,
     "latest_requested": "2026-11-29"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2471,15 +2471,13 @@
      "installs_7d": 99,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 2718,
-      "page_views": 44,
-      "product_page_views": 43,
-      "taps": 30,
+      "impressions": null,
+      "page_views": null,
+      "product_page_views": null,
+      "taps": null,
       "downloads": 18,
       "first_time_downloads": 17,
-      "redownloads": 1,
-      "impression_to_page_view_pct": 1.62,
-      "page_view_to_download_pct": 38.64
+      "redownloads": 1
      },
      "daily": [
       {
@@ -2490,9 +2488,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": 796,
-       "page_views": 16,
-       "product_page_views": 16,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 5,
        "first_time_downloads": 5,
        "opt_in_rate_pct": null
@@ -2505,9 +2503,9 @@
        "deletions": 2,
        "installs": 26,
        "crashes": null,
-       "impressions": 796,
-       "page_views": 17,
-       "product_page_views": 16,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 9,
        "first_time_downloads": 8,
        "opt_in_rate_pct": null
@@ -2520,9 +2518,9 @@
        "deletions": 0,
        "installs": 17,
        "crashes": null,
-       "impressions": 1066,
-       "page_views": 11,
-       "product_page_views": 11,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 4,
        "first_time_downloads": 4,
        "opt_in_rate_pct": null
@@ -2535,9 +2533,9 @@
        "deletions": 1,
        "installs": 6,
        "crashes": null,
-       "impressions": 17,
-       "page_views": 0,
-       "product_page_views": 0,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2550,9 +2548,9 @@
        "deletions": 1,
        "installs": 17,
        "crashes": null,
-       "impressions": 32,
-       "page_views": 0,
-       "product_page_views": 0,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2565,9 +2563,9 @@
        "deletions": 0,
        "installs": 23,
        "crashes": null,
-       "impressions": 11,
-       "page_views": 0,
-       "product_page_views": 0,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2620,7 +2618,10 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "discovery: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
+     ]
     },
     "6819824551": {
      "id": "6819824551",
@@ -2821,7 +2822,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-11-30 12:53 EST",
+   "generated_at": "2026-11-30 13:26 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
