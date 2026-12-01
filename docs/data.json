@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 12:53 EST",
+ "updated_at": "2026-12-01 13:31 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2527,13 +2527,15 @@
      "installs_7d": 106,
      "crashes_7d": null,
      "funnel": {
-      "impressions": null,
-      "page_views": null,
-      "product_page_views": null,
-      "taps": null,
+      "impressions": 1928,
+      "page_views": 29,
+      "product_page_views": 28,
+      "taps": 22,
       "downloads": 13,
       "first_time_downloads": 12,
-      "redownloads": 1
+      "redownloads": 1,
+      "impression_to_page_view_pct": 1.5,
+      "page_view_to_download_pct": 41.38
      },
      "daily": [
       {
@@ -2544,9 +2546,9 @@
        "deletions": 2,
        "installs": 26,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 796,
+       "page_views": 17,
+       "product_page_views": 16,
        "downloads": 9,
        "first_time_downloads": 8,
        "opt_in_rate_pct": null
@@ -2559,9 +2561,9 @@
        "deletions": 0,
        "installs": 17,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 1066,
+       "page_views": 11,
+       "product_page_views": 11,
        "downloads": 4,
        "first_time_downloads": 4,
        "opt_in_rate_pct": null
@@ -2574,9 +2576,9 @@
        "deletions": 1,
        "installs": 6,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 17,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2589,9 +2591,9 @@
        "deletions": 1,
        "installs": 17,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 32,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2604,9 +2606,9 @@
        "deletions": 0,
        "installs": 23,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 11,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2619,9 +2621,9 @@
        "deletions": 0,
        "installs": 12,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 6,
+       "page_views": 1,
+       "product_page_views": 1,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2674,10 +2676,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "discovery: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/386b248e-9468-4688-93fb-875cf41915aa/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -2878,7 +2877,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-01 12:53 EST",
+   "generated_at": "2026-12-01 13:31 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
