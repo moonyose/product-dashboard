@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 13:31 EST",
+ "updated_at": "2026-12-01 14:25 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2527,7 +2527,7 @@
      "installs_7d": 106,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 1928,
+      "impressions": 1939,
       "page_views": 29,
       "product_page_views": 28,
       "taps": 22,
@@ -2636,9 +2636,9 @@
        "deletions": 1,
        "installs": 5,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 11,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2705,15 +2705,15 @@
      "installs_7d": 128,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 2491,
-      "page_views": 107,
-      "product_page_views": 104,
-      "taps": 60,
+      "impressions": 2536,
+      "page_views": 110,
+      "product_page_views": 107,
+      "taps": 63,
       "downloads": 39,
       "first_time_downloads": 39,
       "redownloads": 0,
-      "impression_to_page_view_pct": 4.3,
-      "page_view_to_download_pct": 36.45
+      "impression_to_page_view_pct": 4.34,
+      "page_view_to_download_pct": 35.45
      },
      "daily": [
       {
@@ -2814,9 +2814,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 45,
+       "page_views": 3,
+       "product_page_views": 3,
        "downloads": 2,
        "first_time_downloads": 2,
        "opt_in_rate_pct": null
@@ -2877,7 +2877,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-01 13:31 EST",
+   "generated_at": "2026-12-01 14:25 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
