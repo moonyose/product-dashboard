@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 22:29 EST",
+ "updated_at": "2026-12-02 07:45 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -44,8 +44,8 @@
    "reach": 1464,
    "cpm": "17.00578",
    "frequency": "1.772541",
-   "date_start": "2023-11-01",
-   "date_stop": "2026-12-01",
+   "date_start": "2023-11-02",
+   "date_stop": "2026-12-02",
    "link_clicks": 13,
    "all_clicks": 19,
    "link_ctr": 0.501,
@@ -338,7 +338,7 @@
   "reports": {
    "range": [
     "2026-10-11",
-    "2026-11-30"
+    "2026-12-01"
    ],
    "dates": [
     "2026-10-11",
@@ -391,7 +391,8 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ],
    "sales_status": {
     "2026-10-11": "ok",
@@ -444,7 +445,8 @@
     "2026-11-27": "ok",
     "2026-11-28": "ok",
     "2026-11-29": "ok",
-    "2026-11-30": "ok"
+    "2026-11-30": "ok",
+    "2026-12-01": "pending"
    },
    "event_report_days": [
     "2026-10-12",
@@ -493,7 +495,9 @@
     "2026-11-29",
     "2026-11-30"
    ],
-   "pending_days": [],
+   "pending_days": [
+    "2026-12-01"
+   ],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -548,7 +552,8 @@
       0,
       0,
       0,
-      0
+      0,
+      null
      ],
      "redownloads": [
       0,
@@ -601,7 +606,8 @@
       0,
       0,
       1,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -654,7 +660,8 @@
       132,
       15,
       20,
-      9
+      9,
+      null
      ],
      "launch": "2026-10-11",
      "total_first_time": 289,
@@ -713,7 +720,8 @@
       3,
       4,
       3,
-      2
+      2,
+      null
      ],
      "redownloads": [
       0,
@@ -766,7 +774,8 @@
       2,
       0,
       0,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -819,7 +828,8 @@
       9,
       4,
       5,
-      8
+      8,
+      null
      ],
      "launch": "2026-10-16",
      "total_first_time": 407,
@@ -2440,11 +2450,11 @@
     }
    },
    "stats": {
-    "days": 51,
-    "requests": 0,
+    "days": 52,
+    "requests": 2,
     "cache_hits": 102,
-    "seconds": 0.02,
-    "latest_requested": "2026-11-30"
+    "seconds": 1.45,
+    "latest_requested": "2026-12-01"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
   },
@@ -2525,7 +2535,7 @@
      "retention": null,
      "deletions_7d": 5,
      "installs_7d": 106,
-     "crashes_7d": null,
+     "crashes_7d": 11,
      "funnel": {
       "impressions": 1939,
       "page_views": 29,
@@ -2635,7 +2645,7 @@
        "avg_session_sec": null,
        "deletions": 1,
        "installs": 5,
-       "crashes": null,
+       "crashes": 11,
        "impressions": 11,
        "page_views": 0,
        "product_page_views": 0,
@@ -2877,7 +2887,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-01 22:29 EST",
+   "generated_at": "2026-12-02 07:46 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
