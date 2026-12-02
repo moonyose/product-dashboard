@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 15:34 EST",
+ "updated_at": "2026-12-02 16:30 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -86,7 +86,7 @@
     "id": "6805914932",
     "name": "LaneSync - Sprint Timer",
     "version": "1.0.5",
-    "state": "WAITING_FOR_REVIEW",
+    "state": "IN_REVIEW",
     "created": "2026-12-02T06:16:10-08:00",
     "public": true,
     "icon": "icons/app_6805914932.png"
@@ -2460,7 +2460,7 @@
     "days": 52,
     "requests": 0,
     "cache_hits": 104,
-    "seconds": 0.02,
+    "seconds": 0.01,
     "latest_requested": "2026-12-01"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2530,134 +2530,34 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-11-25",
-      "end": "2026-12-01",
-      "days": 7
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "days": 1
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": 12,
-     "active_devices_latest": 2,
-     "avg_daily_active_devices": 2.0,
-     "avg_session_sec": 45.5,
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
      "retention": null,
-     "deletions_7d": 3,
-     "installs_7d": 80,
+     "deletions_7d": null,
+     "installs_7d": null,
      "crashes_7d": 11,
-     "funnel": {
-      "impressions": 1152,
-      "page_views": 16,
-      "product_page_views": 16,
-      "taps": 8,
-      "downloads": 4,
-      "first_time_downloads": 4,
-      "redownloads": 0,
-      "impression_to_page_view_pct": 1.39,
-      "page_view_to_download_pct": 25.0
-     },
+     "funnel": null,
      "daily": [
-      {
-       "date": "2026-11-25",
-       "sessions": 12,
-       "active_devices": 2,
-       "avg_session_sec": 45.5,
-       "deletions": 0,
-       "installs": 17,
-       "crashes": null,
-       "impressions": 1066,
-       "page_views": 11,
-       "product_page_views": 11,
-       "downloads": 4,
-       "first_time_downloads": 4,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-26",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 6,
-       "crashes": null,
-       "impressions": 17,
-       "page_views": 0,
-       "product_page_views": 0,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-27",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 17,
-       "crashes": null,
-       "impressions": 32,
-       "page_views": 0,
-       "product_page_views": 0,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-28",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 0,
-       "installs": 23,
-       "crashes": null,
-       "impressions": 11,
-       "page_views": 0,
-       "product_page_views": 0,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-29",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 0,
-       "installs": 12,
-       "crashes": null,
-       "impressions": 6,
-       "page_views": 1,
-       "product_page_views": 1,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-11-30",
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 5,
-       "crashes": 11,
-       "impressions": 12,
-       "page_views": 0,
-       "product_page_views": 0,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-12-01",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
        "deletions": null,
        "installs": null,
-       "crashes": null,
-       "impressions": 8,
-       "page_views": 4,
-       "product_page_views": 4,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "crashes": 11,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       }
      ],
@@ -2693,7 +2593,13 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "downloads: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/050dffe0-05dc-4139-85e1-0464c24950ba/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+      "installs_deletes: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReports/r6-69bd9a41-cc00-442a-906c-f2caedc19f1e/instances?limit=200&filter%5Bgranularity%5D=DAILY (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+      "sessions: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReports/r8-69bd9a41-cc00-442a-906c-f2caedc19f1e/instances?limit=200&filter%5Bgranularity%5D=DAILY (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+      "discovery: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/16cdc7a8-4015-419c-8238-deef2e8cbcb0/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+     ]
     },
     "6819824551": {
      "id": "6819824551",
@@ -2718,8 +2624,8 @@
       "day7_pct": 19.6,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": 7,
-     "installs_7d": 103,
+     "deletions_7d": null,
+     "installs_7d": null,
      "crashes_7d": null,
      "funnel": {
       "impressions": 1232,
@@ -2738,8 +2644,8 @@
        "sessions": 11,
        "active_devices": 1,
        "avg_session_sec": 63.5,
-       "deletions": 1,
-       "installs": 45,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 917,
        "page_views": 30,
@@ -2753,8 +2659,8 @@
        "sessions": 9,
        "active_devices": 1,
        "avg_session_sec": 63.2,
-       "deletions": 2,
-       "installs": 34,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 92,
        "page_views": 5,
@@ -2768,8 +2674,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": 0,
-       "installs": 15,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 62,
        "page_views": 10,
@@ -2783,8 +2689,8 @@
        "sessions": 12,
        "active_devices": 1,
        "avg_session_sec": 52.0,
-       "deletions": 3,
-       "installs": 5,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 34,
        "page_views": 8,
@@ -2798,8 +2704,8 @@
        "sessions": 7,
        "active_devices": 1,
        "avg_session_sec": 6.7,
-       "deletions": 1,
-       "installs": 4,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 46,
        "page_views": 3,
@@ -2872,6 +2778,9 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "installs_deletes: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/f39fc87b-2c23-4699-8fe8-0145c0c04f4f/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -2894,7 +2803,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-02 15:34 EST",
+   "generated_at": "2026-12-02 16:30 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
