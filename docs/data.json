@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 10:33 EST",
+ "updated_at": "2026-12-02 11:33 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -493,11 +493,10 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
-   ],
-   "pending_days": [
+    "2026-11-30",
     "2026-12-01"
    ],
+   "pending_days": [],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -2317,13 +2316,21 @@
       "AU": 1
      },
      "conversions": 0,
-     "cancellations": 0,
-     "events": [],
+     "cancellations": 1,
+     "events": [
+      {
+       "report_date": "2026-12-01",
+       "event_date": "2026-12-01",
+       "event": "Cancel",
+       "quantity": 1,
+       "country": "AU"
+      }
+     ],
      "expected_first_charge": "2026-12-01",
      "expected_in_reports": "2026-12-02",
      "price_usd": 4.99,
      "price_local": "A$7.99",
-     "status": "due / awaiting report"
+     "status": "cancelled"
     },
     {
      "start": "2026-11-24",
@@ -2402,13 +2409,13 @@
     }
    ],
    "next_conversion": {
-    "start": "2026-11-24",
+    "start": "2026-11-27",
     "app": "StrideLab",
-    "product": "StrideLab Pro Monthly",
+    "product": "StrideLab Pro Yearly",
     "type": "intro trial",
     "count": 1,
-    "expected_first_charge": "2026-12-01",
-    "expected_in_reports": "2026-12-02",
+    "expected_first_charge": "2026-12-04",
+    "expected_in_reports": "2026-12-05",
     "trial_length": "7 Days"
    },
    "subscriptions": {
@@ -2453,7 +2460,7 @@
     "days": 52,
     "requests": 1,
     "cache_hits": 103,
-    "seconds": 0.61,
+    "seconds": 1.08,
     "latest_requested": "2026-12-01"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2535,15 +2542,17 @@
      "retention": null,
      "deletions_7d": 3,
      "installs_7d": 80,
-     "crashes_7d": 11,
+     "crashes_7d": null,
      "funnel": {
-      "impressions": null,
-      "page_views": null,
-      "product_page_views": null,
-      "taps": null,
+      "impressions": 1143,
+      "page_views": 12,
+      "product_page_views": 12,
+      "taps": 7,
       "downloads": 4,
       "first_time_downloads": 4,
-      "redownloads": 0
+      "redownloads": 0,
+      "impression_to_page_view_pct": 1.05,
+      "page_view_to_download_pct": 33.33
      },
      "daily": [
       {
@@ -2554,9 +2563,9 @@
        "deletions": 0,
        "installs": 17,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 1066,
+       "page_views": 11,
+       "product_page_views": 11,
        "downloads": 4,
        "first_time_downloads": 4,
        "opt_in_rate_pct": null
@@ -2569,9 +2578,9 @@
        "deletions": 1,
        "installs": 6,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 17,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2584,9 +2593,9 @@
        "deletions": 1,
        "installs": 17,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 32,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2599,9 +2608,9 @@
        "deletions": 0,
        "installs": 23,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 11,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2614,9 +2623,9 @@
        "deletions": 0,
        "installs": 12,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 6,
+       "page_views": 1,
+       "product_page_views": 1,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2628,10 +2637,10 @@
        "avg_session_sec": null,
        "deletions": 1,
        "installs": 5,
-       "crashes": 11,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "crashes": null,
+       "impressions": 11,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2686,7 +2695,7 @@
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
      "kind_errors": [
-      "discovery: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/780da000-4b16-4322-96bf-99a8214e8eff/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+      "crashes: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
      ]
     },
     "6819824551": {
@@ -2888,7 +2897,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-02 10:34 EST",
+   "generated_at": "2026-12-02 11:34 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
