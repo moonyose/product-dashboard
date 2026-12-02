@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 18:28 EST",
+ "updated_at": "2026-12-02 18:47 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2460,7 +2460,7 @@
     "days": 52,
     "requests": 0,
     "cache_hits": 104,
-    "seconds": 0.03,
+    "seconds": 0.01,
     "latest_requested": "2026-12-01"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2524,358 +2524,50 @@
     "6805914932": {
      "id": "6805914932",
      "name": "LaneSync",
-     "status": "ready",
-     "note": null,
+     "status": "error",
+     "note": "ASC Analytics API error (500): An unexpected error occurred on the server side. If this issue continues, contact us at https://developer.apple.com/contact/.",
      "request_id": "69bd9a41-cc00-442a-906c-f2caedc19f1e",
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
-     "window": {
-      "start": "2026-11-25",
-      "end": "2026-12-01",
-      "days": 7
-     },
+     "window": null,
      "opt_in_rate_pct": null,
-     "sessions_7d": 12,
-     "active_devices_latest": 2,
-     "avg_daily_active_devices": 2.0,
-     "avg_session_sec": 45.5,
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
      "retention": null,
-     "deletions_7d": 3,
-     "installs_7d": 80,
-     "crashes_7d": 11,
-     "funnel": {
-      "impressions": null,
-      "page_views": null,
-      "product_page_views": null,
-      "taps": null,
-      "downloads": 4,
-      "first_time_downloads": 4,
-      "redownloads": 0
-     },
-     "daily": [
-      {
-       "date": "2026-11-25",
-       "sessions": 12,
-       "active_devices": 2,
-       "avg_session_sec": 45.5,
-       "deletions": 0,
-       "installs": 17,
-       "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 4,
-       "first_time_downloads": 4,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-26",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 6,
-       "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-27",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 17,
-       "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-28",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 0,
-       "installs": 23,
-       "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-29",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 0,
-       "installs": 12,
-       "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-30",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 5,
-       "crashes": 11,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-12-01",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 0,
-       "first_time_downloads": 0,
-       "opt_in_rate_pct": null
-      }
-     ],
-     "reports_found": [
-      {
-       "kind": "downloads",
-       "name": "App Downloads Standard",
-       "category": "COMMERCE"
-      },
-      {
-       "kind": "installs_deletes",
-       "name": "App Store Installation and Deletion Standard",
-       "category": "APP_USAGE"
-      },
-      {
-       "kind": "sessions",
-       "name": "App Sessions Standard",
-       "category": "APP_USAGE"
-      },
-      {
-       "kind": "discovery",
-       "name": "App Store Discovery and Engagement Standard",
-       "category": "APP_STORE_ENGAGEMENT"
-      },
-      {
-       "kind": "crashes",
-       "name": "App Crashes",
-       "category": "APP_USAGE"
-      },
-      {
-       "kind": "opt_in",
-       "name": "App Opt In",
-       "category": "APP_USAGE"
-      }
-     ],
+     "deletions_7d": null,
+     "installs_7d": null,
+     "crashes_7d": null,
+     "funnel": null,
+     "daily": [],
+     "reports_found": [],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "discovery: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-     ]
+     "permission_error": false
     },
     "6819824551": {
      "id": "6819824551",
      "name": "StrideLab",
-     "status": "ready",
-     "note": null,
+     "status": "error",
+     "note": "ASC Analytics API error (500): An unexpected error occurred on the server side. If this issue continues, contact us at https://developer.apple.com/contact/.",
      "request_id": "a72a1638-238a-44e6-9ce1-a22864e752dd",
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
-     "window": {
-      "start": "2026-11-25",
-      "end": "2026-12-01",
-      "days": 7
-     },
+     "window": null,
      "opt_in_rate_pct": null,
-     "sessions_7d": 39,
-     "active_devices_latest": 1,
-     "avg_daily_active_devices": 1.0,
-     "avg_session_sec": 49.7,
-     "retention": {
-      "day1_pct": 20.7,
-      "day7_pct": 19.6,
-      "source": "app sessions, App Download Date, opted-in users"
-     },
-     "deletions_7d": 7,
-     "installs_7d": 103,
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
+     "retention": null,
+     "deletions_7d": null,
+     "installs_7d": null,
      "crashes_7d": null,
-     "funnel": {
-      "impressions": 1232,
-      "page_views": 63,
-      "product_page_views": 62,
-      "taps": 37,
-      "downloads": 23,
-      "first_time_downloads": 23,
-      "redownloads": 0,
-      "impression_to_page_view_pct": 5.11,
-      "page_view_to_download_pct": 36.51
-     },
-     "daily": [
-      {
-       "date": "2026-11-25",
-       "sessions": 11,
-       "active_devices": 1,
-       "avg_session_sec": 63.5,
-       "deletions": 1,
-       "installs": 45,
-       "crashes": null,
-       "impressions": 917,
-       "page_views": 30,
-       "product_page_views": 29,
-       "downloads": 9,
-       "first_time_downloads": 9,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-26",
-       "sessions": 9,
-       "active_devices": 1,
-       "avg_session_sec": 63.2,
-       "deletions": 2,
-       "installs": 34,
-       "crashes": null,
-       "impressions": 92,
-       "page_views": 5,
-       "product_page_views": 5,
-       "downloads": 2,
-       "first_time_downloads": 2,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-27",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": 0,
-       "installs": 15,
-       "crashes": null,
-       "impressions": 62,
-       "page_views": 10,
-       "product_page_views": 10,
-       "downloads": 2,
-       "first_time_downloads": 2,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-28",
-       "sessions": 12,
-       "active_devices": 1,
-       "avg_session_sec": 52.0,
-       "deletions": 3,
-       "installs": 5,
-       "crashes": null,
-       "impressions": 34,
-       "page_views": 8,
-       "product_page_views": 8,
-       "downloads": 4,
-       "first_time_downloads": 4,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-29",
-       "sessions": 7,
-       "active_devices": 1,
-       "avg_session_sec": 6.7,
-       "deletions": 1,
-       "installs": 4,
-       "crashes": null,
-       "impressions": 46,
-       "page_views": 3,
-       "product_page_views": 3,
-       "downloads": 3,
-       "first_time_downloads": 3,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-11-30",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": 45,
-       "page_views": 3,
-       "product_page_views": 3,
-       "downloads": 2,
-       "first_time_downloads": 2,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-12-01",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": 36,
-       "page_views": 4,
-       "product_page_views": 4,
-       "downloads": 1,
-       "first_time_downloads": 1,
-       "opt_in_rate_pct": null
-      }
-     ],
-     "reports_found": [
-      {
-       "kind": "downloads",
-       "name": "App Downloads Standard",
-       "category": "COMMERCE"
-      },
-      {
-       "kind": "installs_deletes",
-       "name": "App Store Installation and Deletion Standard",
-       "category": "APP_USAGE"
-      },
-      {
-       "kind": "sessions",
-       "name": "App Sessions Standard",
-       "category": "APP_USAGE"
-      },
-      {
-       "kind": "discovery",
-       "name": "App Store Discovery and Engagement Standard",
-       "category": "APP_STORE_ENGAGEMENT"
-      },
-      {
-       "kind": "crashes",
-       "name": "App Crashes",
-       "category": "APP_USAGE"
-      },
-      {
-       "kind": "opt_in",
-       "name": "App Opt In",
-       "category": "APP_USAGE"
-      }
-     ],
+     "funnel": null,
+     "daily": [],
+     "reports_found": [],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "opt_in: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-     ]
+     "permission_error": false
     }
    },
    "requests": {
@@ -2896,7 +2588,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-02 18:29 EST",
+   "generated_at": "2026-12-02 18:47 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
