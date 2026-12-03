@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 07:51 EST",
+ "updated_at": "2026-12-03 08:32 EST",
  "errors": [
   "asc_reports SALES: fetch failed for 2026-12-02 (error:HTTP 500)",
   "asc_reports SUBEVT: fetch failed for 2026-12-02 (error:HTTP 500)"
@@ -2471,7 +2471,7 @@
     "days": 53,
     "requests": 2,
     "cache_hits": 104,
-    "seconds": 18.09,
+    "seconds": 18.79,
     "latest_requested": "2026-12-02"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2905,7 +2905,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-03 07:51 EST",
+   "generated_at": "2026-12-03 08:33 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
