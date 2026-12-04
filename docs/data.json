@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 08:35 EST",
+ "updated_at": "2026-12-04 09:27 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2479,7 +2479,7 @@
     "days": 54,
     "requests": 3,
     "cache_hits": 105,
-    "seconds": 1.66,
+    "seconds": 1.63,
     "latest_requested": "2026-12-03"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2567,11 +2567,11 @@
       "page_views": 8,
       "product_page_views": 8,
       "taps": 5,
-      "downloads": 1,
-      "first_time_downloads": 1,
+      "downloads": 3,
+      "first_time_downloads": 3,
       "redownloads": 0,
       "impression_to_page_view_pct": 8.89,
-      "page_view_to_download_pct": 12.5
+      "page_view_to_download_pct": 37.5
      },
      "daily": [
       {
@@ -2675,8 +2675,8 @@
        "impressions": null,
        "page_views": null,
        "product_page_views": null,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 2,
        "opt_in_rate_pct": null
       }
      ],
@@ -2723,50 +2723,35 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-11-26",
-      "end": "2026-12-02",
+      "start": "2026-11-27",
+      "end": "2026-12-03",
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": 28,
+     "sessions_7d": 19,
      "active_devices_latest": 1,
      "avg_daily_active_devices": 1.0,
-     "avg_session_sec": 44.3,
+     "avg_session_sec": 35.3,
      "retention": {
       "day1_pct": 20.7,
       "day7_pct": 19.6,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": 6,
-     "installs_7d": 58,
+     "deletions_7d": 4,
+     "installs_7d": 24,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 349,
-      "page_views": 37,
-      "product_page_views": 37,
-      "taps": 24,
-      "downloads": 15,
-      "first_time_downloads": 15,
+      "impressions": 257,
+      "page_views": 32,
+      "product_page_views": 32,
+      "taps": 20,
+      "downloads": 16,
+      "first_time_downloads": 16,
       "redownloads": 0,
-      "impression_to_page_view_pct": 10.6,
-      "page_view_to_download_pct": 40.54
+      "impression_to_page_view_pct": 12.45,
+      "page_view_to_download_pct": 50.0
      },
      "daily": [
-      {
-       "date": "2026-11-26",
-       "sessions": 9,
-       "active_devices": 1,
-       "avg_session_sec": 63.2,
-       "deletions": 2,
-       "installs": 34,
-       "crashes": null,
-       "impressions": 92,
-       "page_views": 5,
-       "product_page_views": 5,
-       "downloads": 2,
-       "first_time_downloads": 2,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-11-27",
        "sessions": null,
@@ -2856,6 +2841,21 @@
        "downloads": 1,
        "first_time_downloads": 1,
        "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-03",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 3,
+       "first_time_downloads": 3,
+       "opt_in_rate_pct": null
       }
      ],
      "reports_found": [
@@ -2913,7 +2913,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-04 08:35 EST",
+   "generated_at": "2026-12-04 09:27 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
