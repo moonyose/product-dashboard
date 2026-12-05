@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 09:28 EST",
+ "updated_at": "2026-12-05 10:26 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -110,38 +110,6 @@
    }
   ],
   "sales": [
-   {
-    "date": "2026-11-27",
-    "apps": {
-     "6805914932": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6819824551": {
-      "downloads": 3,
-      "redownloads": 2,
-      "new_subs": 1,
-      "new_subs_paid": 0,
-      "new_subs_free": 1,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6812496973": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     }
-    }
-   },
    {
     "date": "2026-11-28",
     "apps": {
@@ -333,6 +301,38 @@
       "proceeds": 0.0
      }
     }
+   },
+   {
+    "date": "2026-12-04",
+    "apps": {
+     "6805914932": {
+      "downloads": 1,
+      "redownloads": 1,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6819824551": {
+      "downloads": 3,
+      "redownloads": 1,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6812496973": {
+      "downloads": 0,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     }
+    }
    }
   ],
   "reports": {
@@ -452,7 +452,7 @@
     "2026-12-01": "ok",
     "2026-12-02": "ok",
     "2026-12-03": "ok",
-    "2026-12-04": "pending"
+    "2026-12-04": "ok"
    },
    "event_report_days": [
     "2026-10-12",
@@ -564,7 +564,7 @@
       0,
       1,
       2,
-      null
+      1
      ],
      "redownloads": [
       0,
@@ -621,7 +621,7 @@
       1,
       1,
       0,
-      null
+      1
      ],
      "updates": [
       0,
@@ -678,11 +678,11 @@
       7,
       46,
       119,
-      null
+      11
      ],
      "launch": "2026-10-11",
-     "total_first_time": 292,
-     "total_redownloads": 66
+     "total_first_time": 293,
+     "total_redownloads": 67
     },
     "6819824551": {
      "name": "StrideLab",
@@ -741,7 +741,7 @@
       2,
       0,
       2,
-      null
+      3
      ],
      "redownloads": [
       0,
@@ -798,7 +798,7 @@
       0,
       0,
       0,
-      null
+      1
      ],
      "updates": [
       0,
@@ -855,11 +855,11 @@
       2,
       4,
       0,
-      null
+      0
      ],
      "launch": "2026-10-16",
-     "total_first_time": 411,
-     "total_redownloads": 11
+     "total_first_time": 414,
+     "total_redownloads": 12
     }
    },
    "product_types_counted": [
@@ -872,9 +872,9 @@
     "F1"
    ],
    "product_types_seen": {
-    "1F": 703,
-    "3F": 77,
-    "7F": 1334
+    "1F": 707,
+    "3F": 79,
+    "7F": 1345
    },
    "cohorts": [
     {
@@ -2512,7 +2512,7 @@
     "days": 55,
     "requests": 2,
     "cache_hits": 108,
-    "seconds": 1.3,
+    "seconds": 1.5,
     "latest_requested": "2026-12-04"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2521,8 +2521,8 @@
    "proceeds_usd": 164.97,
    "currency": "USD",
    "from": "2026-10-11",
-   "to": "2026-12-03",
-   "days": 54,
+   "to": "2026-12-04",
+   "days": 55,
    "apps": {
     "6805914932": {
      "name": "LaneSync",
@@ -2924,8 +2924,9 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "opt_in_users_7d": 0,
-     "opt_in_downloaders_7d": 0
+     "kind_errors": [
+      "opt_in: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     ]
     }
    },
    "requests": {
@@ -2946,7 +2947,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-05 09:28 EST",
+   "generated_at": "2026-12-05 10:26 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
