@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 16:29 EST",
+ "updated_at": "2026-12-05 17:25 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2519,7 +2519,7 @@
     "days": 55,
     "requests": 0,
     "cache_hits": 110,
-    "seconds": 0.01,
+    "seconds": 0.02,
     "latest_requested": "2026-12-04"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2607,10 +2607,11 @@
       "page_views": 12,
       "product_page_views": 12,
       "taps": 11,
-      "downloads": null,
-      "first_time_downloads": null,
-      "redownloads": null,
-      "impression_to_page_view_pct": 12.77
+      "downloads": 5,
+      "first_time_downloads": 4,
+      "redownloads": 1,
+      "impression_to_page_view_pct": 12.77,
+      "page_view_to_download_pct": 33.33
      },
      "daily": [
       {
@@ -2624,8 +2625,8 @@
        "impressions": 11,
        "page_views": 0,
        "product_page_views": 0,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       },
       {
@@ -2639,8 +2640,8 @@
        "impressions": 6,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       },
       {
@@ -2654,8 +2655,8 @@
        "impressions": 12,
        "page_views": 0,
        "product_page_views": 0,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       },
       {
@@ -2669,8 +2670,8 @@
        "impressions": 8,
        "page_views": 4,
        "product_page_views": 4,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       },
       {
@@ -2684,8 +2685,8 @@
        "impressions": 21,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 1,
+       "first_time_downloads": 1,
        "opt_in_rate_pct": null
       },
       {
@@ -2699,8 +2700,8 @@
        "impressions": 25,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 2,
        "opt_in_rate_pct": null
       },
       {
@@ -2714,8 +2715,8 @@
        "impressions": 11,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 1,
        "opt_in_rate_pct": null
       }
      ],
@@ -2751,10 +2752,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "downloads: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -2955,7 +2953,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-05 16:29 EST",
+   "generated_at": "2026-12-05 17:25 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
