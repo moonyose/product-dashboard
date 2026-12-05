@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 12:53 EST",
+ "updated_at": "2026-12-05 13:32 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2519,7 +2519,7 @@
     "days": 55,
     "requests": 0,
     "cache_hits": 110,
-    "seconds": 0.02,
+    "seconds": 0.01,
     "latest_requested": "2026-12-04"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2603,15 +2603,13 @@
      "installs_7d": 74,
      "crashes_7d": 52,
      "funnel": {
-      "impressions": 83,
-      "page_views": 9,
-      "product_page_views": 9,
-      "taps": 7,
+      "impressions": null,
+      "page_views": null,
+      "product_page_views": null,
+      "taps": null,
       "downloads": 5,
       "first_time_downloads": 4,
-      "redownloads": 1,
-      "impression_to_page_view_pct": 10.84,
-      "page_view_to_download_pct": 44.44
+      "redownloads": 1
      },
      "daily": [
       {
@@ -2622,9 +2620,9 @@
        "deletions": 0,
        "installs": 23,
        "crashes": null,
-       "impressions": 11,
-       "page_views": 0,
-       "product_page_views": 0,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2637,9 +2635,9 @@
        "deletions": 0,
        "installs": 12,
        "crashes": null,
-       "impressions": 6,
-       "page_views": 1,
-       "product_page_views": 1,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2652,9 +2650,9 @@
        "deletions": 1,
        "installs": 5,
        "crashes": 11,
-       "impressions": 12,
-       "page_views": 0,
-       "product_page_views": 0,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2667,9 +2665,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": 8,
-       "page_views": 4,
-       "product_page_views": 4,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -2682,9 +2680,9 @@
        "deletions": null,
        "installs": null,
        "crashes": 41,
-       "impressions": 21,
-       "page_views": 3,
-       "product_page_views": 3,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 1,
        "first_time_downloads": 1,
        "opt_in_rate_pct": null
@@ -2697,9 +2695,9 @@
        "deletions": 0,
        "installs": 11,
        "crashes": null,
-       "impressions": 25,
-       "page_views": 1,
-       "product_page_views": 1,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
        "downloads": 2,
        "first_time_downloads": 2,
        "opt_in_rate_pct": null
@@ -2752,7 +2750,10 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "discovery: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/b92a5fe0-f562-453d-849f-70217a1ec68e/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+     ]
     },
     "6819824551": {
      "id": "6819824551",
@@ -2953,7 +2954,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-05 12:53 EST",
+   "generated_at": "2026-12-05 13:33 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
