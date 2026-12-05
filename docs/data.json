@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 11:30 EST",
+ "updated_at": "2026-12-05 12:29 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -501,11 +501,10 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-03"
-   ],
-   "pending_days": [
+    "2026-12-03",
     "2026-12-04"
    ],
+   "pending_days": [],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -2401,13 +2400,21 @@
       "US": 1
      },
      "conversions": 0,
-     "cancellations": 0,
-     "events": [],
+     "cancellations": 1,
+     "events": [
+      {
+       "report_date": "2026-12-04",
+       "event_date": "2026-12-04",
+       "event": "Cancel",
+       "quantity": 1,
+       "country": "US"
+      }
+     ],
      "expected_first_charge": "2026-12-04",
      "expected_in_reports": "2026-12-05",
      "price_usd": 39.99,
      "price_local": null,
-     "status": "due / awaiting report"
+     "status": "cancelled"
     },
     {
      "start": "2026-11-30",
@@ -2461,13 +2468,13 @@
     }
    ],
    "next_conversion": {
-    "start": "2026-11-27",
+    "start": "2026-11-30",
     "app": "StrideLab",
-    "product": "StrideLab Pro Yearly",
+    "product": "StrideLab Pro Monthly",
     "type": "intro trial",
     "count": 1,
-    "expected_first_charge": "2026-12-04",
-    "expected_in_reports": "2026-12-05",
+    "expected_first_charge": "2026-12-07",
+    "expected_in_reports": "2026-12-08",
     "trial_length": "7 Days"
    },
    "subscriptions": {
@@ -2512,7 +2519,7 @@
     "days": 55,
     "requests": 1,
     "cache_hits": 109,
-    "seconds": 0.65,
+    "seconds": 1.11,
     "latest_requested": "2026-12-04"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2924,9 +2931,8 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "opt_in: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/26b743aa-4324-4184-bbe6-557beda2765e/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+     "opt_in_users_7d": 0,
+     "opt_in_downloaders_7d": 0
     }
    },
    "requests": {
@@ -2947,7 +2953,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-05 11:30 EST",
+   "generated_at": "2026-12-05 12:29 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
