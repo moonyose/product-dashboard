@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 09:34 EST",
+ "updated_at": "2026-12-06 10:31 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -110,38 +110,6 @@
    }
   ],
   "sales": [
-   {
-    "date": "2026-11-28",
-    "apps": {
-     "6805914932": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6819824551": {
-      "downloads": 4,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 1,
-      "proceeds": 3.5
-     },
-     "6812496973": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     }
-    }
-   },
    {
     "date": "2026-11-29",
     "apps": {
@@ -333,6 +301,38 @@
       "proceeds": 0.0
      }
     }
+   },
+   {
+    "date": "2026-12-05",
+    "apps": {
+     "6805914932": {
+      "downloads": 2,
+      "redownloads": 1,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6819824551": {
+      "downloads": 3,
+      "redownloads": 2,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6812496973": {
+      "downloads": 0,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     }
+    }
    }
   ],
   "reports": {
@@ -454,7 +454,7 @@
     "2026-12-02": "ok",
     "2026-12-03": "ok",
     "2026-12-04": "ok",
-    "2026-12-05": "pending"
+    "2026-12-05": "ok"
    },
    "event_report_days": [
     "2026-10-12",
@@ -568,7 +568,7 @@
       1,
       2,
       1,
-      null
+      2
      ],
      "redownloads": [
       0,
@@ -626,7 +626,7 @@
       1,
       0,
       1,
-      null
+      1
      ],
      "updates": [
       0,
@@ -684,11 +684,11 @@
       46,
       119,
       11,
-      null
+      7
      ],
      "launch": "2026-10-11",
-     "total_first_time": 293,
-     "total_redownloads": 67
+     "total_first_time": 295,
+     "total_redownloads": 68
     },
     "6819824551": {
      "name": "StrideLab",
@@ -748,7 +748,7 @@
       0,
       2,
       3,
-      null
+      3
      ],
      "redownloads": [
       0,
@@ -806,7 +806,7 @@
       0,
       0,
       1,
-      null
+      2
      ],
      "updates": [
       0,
@@ -864,11 +864,11 @@
       4,
       0,
       0,
-      null
+      2
      ],
      "launch": "2026-10-16",
-     "total_first_time": 414,
-     "total_redownloads": 12
+     "total_first_time": 417,
+     "total_redownloads": 14
     }
    },
    "product_types_counted": [
@@ -881,9 +881,9 @@
     "F1"
    ],
    "product_types_seen": {
-    "1F": 707,
-    "3F": 79,
-    "7F": 1345
+    "1F": 712,
+    "3F": 82,
+    "7F": 1354
    },
    "cohorts": [
     {
@@ -2529,7 +2529,7 @@
     "days": 56,
     "requests": 2,
     "cache_hits": 110,
-    "seconds": 1.46,
+    "seconds": 1.65,
     "latest_requested": "2026-12-05"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2538,8 +2538,8 @@
    "proceeds_usd": 164.97,
    "currency": "USD",
    "from": "2026-10-11",
-   "to": "2026-12-04",
-   "days": 55,
+   "to": "2026-12-05",
+   "days": 56,
    "apps": {
     "6805914932": {
      "name": "LaneSync",
@@ -2963,7 +2963,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-06 09:34 EST",
+   "generated_at": "2026-12-06 10:31 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
