@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 18:52 EST",
+ "updated_at": "2026-12-05 19:33 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2777,8 +2777,8 @@
       "day7_pct": 19.6,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": null,
-     "installs_7d": null,
+     "deletions_7d": 4,
+     "installs_7d": 9,
      "crashes_7d": null,
      "funnel": {
       "impressions": 292,
@@ -2797,8 +2797,8 @@
        "sessions": 12,
        "active_devices": 1,
        "avg_session_sec": 52.0,
-       "deletions": null,
-       "installs": null,
+       "deletions": 3,
+       "installs": 5,
        "crashes": null,
        "impressions": 34,
        "page_views": 8,
@@ -2812,8 +2812,8 @@
        "sessions": 7,
        "active_devices": 1,
        "avg_session_sec": 6.7,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 4,
        "crashes": null,
        "impressions": 46,
        "page_views": 3,
@@ -2931,9 +2931,6 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "installs_deletes: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -2956,7 +2953,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-05 18:52 EST",
+   "generated_at": "2026-12-05 19:33 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
