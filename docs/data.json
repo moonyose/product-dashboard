@@ -1,8 +1,6 @@
 {
- "updated_at": "2026-12-06 18:50 EST",
- "errors": [
-  "StrideLab analytics: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
- ],
+ "updated_at": "2026-12-06 20:28 EST",
+ "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
   "currency": "USD",
@@ -2537,7 +2535,7 @@
     "days": 56,
     "requests": 0,
     "cache_hits": 112,
-    "seconds": 0.02,
+    "seconds": 0.01,
     "latest_requested": "2026-12-05"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2775,9 +2773,182 @@
     "6819824551": {
      "id": "6819824551",
      "name": "StrideLab",
-     "status": "error",
-     "note": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-     "request_id": "a72a1638-238a-44e6-9ce1-a22864e752dd"
+     "status": "ready",
+     "note": null,
+     "request_id": "a72a1638-238a-44e6-9ce1-a22864e752dd",
+     "access_type": "ONGOING",
+     "stopped_due_to_inactivity": false,
+     "window": {
+      "start": "2026-11-29",
+      "end": "2026-12-05",
+      "days": 7
+     },
+     "opt_in_rate_pct": null,
+     "sessions_7d": 14,
+     "active_devices_latest": 1,
+     "avg_daily_active_devices": 1.0,
+     "avg_session_sec": 21.5,
+     "retention": {
+      "day1_pct": 20.7,
+      "day7_pct": 19.6,
+      "source": "app sessions, App Download Date, opted-in users"
+     },
+     "deletions_7d": 1,
+     "installs_7d": 4,
+     "crashes_7d": null,
+     "funnel": {
+      "impressions": 300,
+      "page_views": 32,
+      "product_page_views": 28,
+      "taps": 20,
+      "downloads": 15,
+      "first_time_downloads": 15,
+      "redownloads": 0,
+      "impression_to_page_view_pct": 10.67,
+      "page_view_to_download_pct": 46.88
+     },
+     "daily": [
+      {
+       "date": "2026-11-29",
+       "sessions": 7,
+       "active_devices": 1,
+       "avg_session_sec": 6.7,
+       "deletions": 1,
+       "installs": 4,
+       "crashes": null,
+       "impressions": 46,
+       "page_views": 3,
+       "product_page_views": 3,
+       "downloads": 3,
+       "first_time_downloads": 3,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-11-30",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 45,
+       "page_views": 3,
+       "product_page_views": 3,
+       "downloads": 2,
+       "first_time_downloads": 2,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-01",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 36,
+       "page_views": 4,
+       "product_page_views": 4,
+       "downloads": 1,
+       "first_time_downloads": 1,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-02",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 34,
+       "page_views": 4,
+       "product_page_views": 4,
+       "downloads": 1,
+       "first_time_downloads": 1,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-03",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 45,
+       "page_views": 7,
+       "product_page_views": 4,
+       "downloads": 3,
+       "first_time_downloads": 3,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-04",
+       "sessions": 7,
+       "active_devices": 1,
+       "avg_session_sec": 36.3,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 52,
+       "page_views": 4,
+       "product_page_views": 4,
+       "downloads": 2,
+       "first_time_downloads": 2,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-05",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 42,
+       "page_views": 7,
+       "product_page_views": 6,
+       "downloads": 3,
+       "first_time_downloads": 3,
+       "opt_in_rate_pct": null
+      }
+     ],
+     "reports_found": [
+      {
+       "kind": "downloads",
+       "name": "App Downloads Standard",
+       "category": "COMMERCE"
+      },
+      {
+       "kind": "installs_deletes",
+       "name": "App Store Installation and Deletion Standard",
+       "category": "APP_USAGE"
+      },
+      {
+       "kind": "sessions",
+       "name": "App Sessions Standard",
+       "category": "APP_USAGE"
+      },
+      {
+       "kind": "discovery",
+       "name": "App Store Discovery and Engagement Standard",
+       "category": "APP_STORE_ENGAGEMENT"
+      },
+      {
+       "kind": "crashes",
+       "name": "App Crashes",
+       "category": "APP_USAGE"
+      },
+      {
+       "kind": "opt_in",
+       "name": "App Opt In",
+       "category": "APP_USAGE"
+      }
+     ],
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "opt_in_users_7d": 0,
+     "opt_in_downloaders_7d": 0
     }
    },
    "requests": {
@@ -2798,7 +2969,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-06 18:50 EST",
+   "generated_at": "2026-12-06 20:28 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
