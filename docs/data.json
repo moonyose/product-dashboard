@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 15:25 EST",
+ "updated_at": "2026-12-08 16:34 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -39,13 +39,13 @@
    "video_views": 0
   },
   "lifetime": {
-   "spend": 44.13,
-   "impressions": 2595,
-   "reach": 1464,
    "cpm": "17.00578",
-   "frequency": "1.772541",
    "date_start": "2023-11-08",
    "date_stop": "2026-12-08",
+   "frequency": "1.772541",
+   "impressions": 2595,
+   "reach": 1464,
+   "spend": 44.13,
    "link_clicks": 13,
    "all_clicks": 19,
    "link_ctr": 0.501,
@@ -59,15 +59,15 @@
   "campaigns_7d": [],
   "campaigns_lifetime": [
    {
-    "spend": 44.13,
-    "impressions": 2595,
-    "reach": 1468,
     "cpm": "17.00578",
-    "frequency": "1.767711",
-    "campaign_id": "52589865683494",
-    "campaign_name": "LaneSync | US | $50 total video test",
     "date_start": "2026-10-14",
     "date_stop": "2026-11-16",
+    "frequency": "1.767711",
+    "impressions": 2595,
+    "reach": 1468,
+    "spend": 44.13,
+    "campaign_id": "52589865683494",
+    "campaign_name": "LaneSync | US | $50 total video test",
     "link_clicks": 13,
     "all_clicks": 19,
     "link_ctr": 0.501,
@@ -2586,7 +2586,7 @@
     "days": 58,
     "requests": 0,
     "cache_hits": 116,
-    "seconds": 0.01,
+    "seconds": 0.02,
     "latest_requested": "2026-12-07"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3020,7 +3020,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-08 15:25 EST",
+   "generated_at": "2026-12-08 16:34 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
