@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 10:27 EST",
+ "updated_at": "2026-12-08 11:30 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -510,11 +510,10 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
-   ],
-   "pending_days": [
+    "2026-12-06",
     "2026-12-07"
    ],
+   "pending_days": [],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -2469,7 +2468,15 @@
      },
      "conversions": 0,
      "cancellations": 0,
-     "events": [],
+     "events": [
+      {
+       "report_date": "2026-12-07",
+       "event_date": "2026-12-07",
+       "event": "Billing Retry from Introductory Offer",
+       "quantity": 1,
+       "country": "US"
+      }
+     ],
      "expected_first_charge": "2026-12-07",
      "expected_in_reports": "2026-12-08",
      "price_usd": 4.99,
@@ -2577,9 +2584,9 @@
    },
    "stats": {
     "days": 58,
-    "requests": 2,
-    "cache_hits": 114,
-    "seconds": 1.17,
+    "requests": 1,
+    "cache_hits": 115,
+    "seconds": 1.92,
     "latest_requested": "2026-12-07"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3013,7 +3020,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-08 10:28 EST",
+   "generated_at": "2026-12-08 11:30 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
