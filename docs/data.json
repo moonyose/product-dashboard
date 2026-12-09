@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 20:33 EST",
+ "updated_at": "2026-12-08 21:27 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2692,8 +2692,8 @@
        "impressions": 8,
        "page_views": 4,
        "product_page_views": 4,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2844,8 +2844,8 @@
       "day7_pct": 19.6,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": 0,
-     "installs_7d": 0,
+     "deletions_7d": null,
+     "installs_7d": null,
      "crashes_7d": null,
      "funnel": {
       "impressions": 283,
@@ -2998,6 +2998,9 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "installs_deletes: ASC Analytics API error (401): Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens"
+     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -3020,7 +3023,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-08 20:33 EST",
+   "generated_at": "2026-12-08 21:28 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
