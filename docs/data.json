@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 12:28 EST",
+ "updated_at": "2026-12-09 12:51 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2700,8 +2700,8 @@
      "avg_daily_active_devices": null,
      "avg_session_sec": null,
      "retention": null,
-     "deletions_7d": null,
-     "installs_7d": null,
+     "deletions_7d": 1,
+     "installs_7d": 46,
      "crashes_7d": 42,
      "funnel": {
       "impressions": 104,
@@ -2735,8 +2735,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 0,
+       "installs": 11,
        "crashes": null,
        "impressions": 25,
        "page_views": 1,
@@ -2750,8 +2750,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 0,
+       "installs": 23,
        "crashes": null,
        "impressions": 11,
        "page_views": 3,
@@ -2765,8 +2765,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 0,
+       "installs": 8,
        "crashes": null,
        "impressions": 20,
        "page_views": 3,
@@ -2780,8 +2780,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 4,
        "crashes": null,
        "impressions": 17,
        "page_views": 1,
@@ -2853,10 +2853,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "installs_deletes: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -3057,7 +3054,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-09 12:28 EST",
+   "generated_at": "2026-12-09 12:51 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
