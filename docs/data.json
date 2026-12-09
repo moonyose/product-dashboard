@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 09:27 EST",
+ "updated_at": "2026-12-09 10:29 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -110,38 +110,6 @@
    }
   ],
   "sales": [
-   {
-    "date": "2026-12-01",
-    "apps": {
-     "6805914932": {
-      "downloads": 0,
-      "redownloads": 1,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6819824551": {
-      "downloads": 2,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6812496973": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     }
-    }
-   },
    {
     "date": "2026-12-02",
     "apps": {
@@ -333,6 +301,38 @@
       "proceeds": 0.0
      }
     }
+   },
+   {
+    "date": "2026-12-08",
+    "apps": {
+     "6805914932": {
+      "downloads": 5,
+      "redownloads": 0,
+      "new_subs": 1,
+      "new_subs_paid": 0,
+      "new_subs_free": 1,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6819824551": {
+      "downloads": 2,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6812496973": {
+      "downloads": 0,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     }
+    }
    }
   ],
   "reports": {
@@ -460,7 +460,7 @@
     "2026-12-05": "ok",
     "2026-12-06": "ok",
     "2026-12-07": "ok",
-    "2026-12-08": "pending"
+    "2026-12-08": "ok"
    },
    "event_report_days": [
     "2026-10-12",
@@ -580,7 +580,7 @@
       2,
       0,
       0,
-      null
+      5
      ],
      "redownloads": [
       0,
@@ -641,7 +641,7 @@
       1,
       2,
       0,
-      null
+      0
      ],
      "updates": [
       0,
@@ -702,10 +702,10 @@
       7,
       8,
       8,
-      null
+      4
      ],
      "launch": "2026-10-11",
-     "total_first_time": 295,
+     "total_first_time": 300,
      "total_redownloads": 70
     },
     "6819824551": {
@@ -769,7 +769,7 @@
       3,
       5,
       1,
-      null
+      2
      ],
      "redownloads": [
       0,
@@ -830,7 +830,7 @@
       2,
       0,
       0,
-      null
+      0
      ],
      "updates": [
       0,
@@ -891,10 +891,10 @@
       2,
       1,
       0,
-      null
+      1
      ],
      "launch": "2026-10-16",
-     "total_first_time": 423,
+     "total_first_time": 425,
      "total_redownloads": 14
     }
    },
@@ -908,9 +908,9 @@
     "F1"
    ],
    "product_types_seen": {
-    "1F": 718,
+    "1F": 725,
     "3F": 84,
-    "7F": 1371
+    "7F": 1376
    },
    "cohorts": [
     {
@@ -2594,9 +2594,9 @@
    },
    "stats": {
     "days": 59,
-    "requests": 2,
-    "cache_hits": 116,
-    "seconds": 1.33,
+    "requests": 1,
+    "cache_hits": 117,
+    "seconds": 0.68,
     "latest_requested": "2026-12-08"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2605,8 +2605,8 @@
    "proceeds_usd": 164.97,
    "currency": "USD",
    "from": "2026-10-11",
-   "to": "2026-12-07",
-   "days": 58,
+   "to": "2026-12-08",
+   "days": 59,
    "apps": {
     "6805914932": {
      "name": "LaneSync",
@@ -3030,7 +3030,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-09 09:27 EST",
+   "generated_at": "2026-12-09 10:29 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
