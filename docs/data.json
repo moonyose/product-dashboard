@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 13:33 EST",
+ "updated_at": "2026-12-09 14:30 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2704,15 +2704,15 @@
      "installs_7d": 46,
      "crashes_7d": 42,
      "funnel": {
-      "impressions": 104,
-      "page_views": 12,
-      "product_page_views": 12,
-      "taps": 12,
+      "impressions": 127,
+      "page_views": 17,
+      "product_page_views": 17,
+      "taps": 23,
       "downloads": 12,
       "first_time_downloads": 11,
       "redownloads": 1,
-      "impression_to_page_view_pct": 11.54,
-      "page_view_to_download_pct": 91.67
+      "impression_to_page_view_pct": 13.39,
+      "page_view_to_download_pct": 64.71
      },
      "daily": [
       {
@@ -2813,9 +2813,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 23,
+       "page_views": 5,
+       "product_page_views": 5,
        "downloads": 5,
        "first_time_downloads": 5,
        "opt_in_rate_pct": null
@@ -2882,15 +2882,15 @@
      "installs_7d": 0,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 247,
-      "page_views": 33,
-      "product_page_views": 29,
-      "taps": 24,
+      "impressions": 338,
+      "page_views": 40,
+      "product_page_views": 35,
+      "taps": 28,
       "downloads": 17,
       "first_time_downloads": 17,
       "redownloads": 0,
-      "impression_to_page_view_pct": 13.36,
-      "page_view_to_download_pct": 51.52
+      "impression_to_page_view_pct": 11.83,
+      "page_view_to_download_pct": 42.5
      },
      "daily": [
       {
@@ -2991,9 +2991,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 91,
+       "page_views": 7,
+       "product_page_views": 6,
        "downloads": 3,
        "first_time_downloads": 3,
        "opt_in_rate_pct": null
@@ -3054,7 +3054,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-09 13:33 EST",
+   "generated_at": "2026-12-09 14:30 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
