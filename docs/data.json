@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 22:29 EST",
+ "updated_at": "2026-12-10 07:52 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -40,8 +40,8 @@
   },
   "lifetime": {
    "cpm": "17.00578",
-   "date_start": "2023-11-09",
-   "date_stop": "2026-12-09",
+   "date_start": "2023-11-10",
+   "date_stop": "2026-12-10",
    "frequency": "1.772541",
    "impressions": 2595,
    "reach": 1464,
@@ -338,7 +338,7 @@
   "reports": {
    "range": [
     "2026-10-11",
-    "2026-12-08"
+    "2026-12-09"
    ],
    "dates": [
     "2026-10-11",
@@ -399,7 +399,8 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
    ],
    "sales_status": {
     "2026-10-11": "ok",
@@ -460,7 +461,8 @@
     "2026-12-05": "ok",
     "2026-12-06": "ok",
     "2026-12-07": "ok",
-    "2026-12-08": "ok"
+    "2026-12-08": "ok",
+    "2026-12-09": "pending"
    },
    "event_report_days": [
     "2026-10-12",
@@ -516,7 +518,9 @@
     "2026-12-07",
     "2026-12-08"
    ],
-   "pending_days": [],
+   "pending_days": [
+    "2026-12-09"
+   ],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -579,7 +583,8 @@
       2,
       0,
       0,
-      5
+      5,
+      null
      ],
      "redownloads": [
       0,
@@ -640,7 +645,8 @@
       1,
       2,
       0,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -701,7 +707,8 @@
       7,
       8,
       8,
-      4
+      4,
+      null
      ],
      "launch": "2026-10-11",
      "total_first_time": 300,
@@ -768,7 +775,8 @@
       3,
       5,
       1,
-      2
+      2,
+      null
      ],
      "redownloads": [
       0,
@@ -829,7 +837,8 @@
       2,
       0,
       0,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -890,7 +899,8 @@
       2,
       1,
       0,
-      1
+      1,
+      null
      ],
      "launch": "2026-10-16",
      "total_first_time": 425,
@@ -2515,7 +2525,7 @@
      "expected_in_reports": "2026-12-11",
      "price_usd": 4.99,
      "price_local": "EST 5.99",
-     "status": "in trial"
+     "status": "due / awaiting report"
     },
     {
      "start": "2026-12-06",
@@ -2569,13 +2579,13 @@
     }
    ],
    "next_conversion": {
-    "start": "2026-11-30",
+    "start": "2026-12-03",
     "app": "StrideLab",
     "product": "StrideLab Pro Monthly",
     "type": "intro trial",
     "count": 1,
-    "expected_first_charge": "2026-12-07",
-    "expected_in_reports": "2026-12-08",
+    "expected_first_charge": "2026-12-10",
+    "expected_in_reports": "2026-12-11",
     "trial_length": "7 Days"
    },
    "subscriptions": {
@@ -2617,11 +2627,11 @@
     }
    },
    "stats": {
-    "days": 59,
-    "requests": 0,
+    "days": 60,
+    "requests": 2,
     "cache_hits": 118,
-    "seconds": 0.02,
-    "latest_requested": "2026-12-08"
+    "seconds": 1.72,
+    "latest_requested": "2026-12-09"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
   },
@@ -2690,8 +2700,8 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-12-02",
-      "end": "2026-12-08",
+      "start": "2026-12-03",
+      "end": "2026-12-09",
       "days": 7
      },
      "opt_in_rate_pct": null,
@@ -2702,34 +2712,19 @@
      "retention": null,
      "deletions_7d": 1,
      "installs_7d": 46,
-     "crashes_7d": 42,
+     "crashes_7d": 0,
      "funnel": {
-      "impressions": 127,
-      "page_views": 17,
-      "product_page_views": 17,
-      "taps": 23,
-      "downloads": 12,
-      "first_time_downloads": 11,
+      "impressions": 106,
+      "page_views": 14,
+      "product_page_views": 14,
+      "taps": 19,
+      "downloads": 11,
+      "first_time_downloads": 10,
       "redownloads": 1,
-      "impression_to_page_view_pct": 13.39,
-      "page_view_to_download_pct": 64.71
+      "impression_to_page_view_pct": 13.21,
+      "page_view_to_download_pct": 71.43
      },
      "daily": [
-      {
-       "date": "2026-12-02",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": 42,
-       "impressions": 21,
-       "page_views": 3,
-       "product_page_views": 3,
-       "downloads": 1,
-       "first_time_downloads": 1,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-12-03",
        "sessions": null,
@@ -2819,6 +2814,21 @@
        "downloads": 5,
        "first_time_downloads": 5,
        "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-09",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
+       "opt_in_rate_pct": null
       }
      ],
      "reports_found": [
@@ -2874,7 +2884,7 @@
      "avg_daily_active_devices": 1.0,
      "avg_session_sec": 36.3,
      "retention": {
-      "day1_pct": 20.7,
+      "day1_pct": 22.9,
       "day7_pct": 19.6,
       "source": "app sessions, App Download Date, opted-in users"
      },
@@ -2886,11 +2896,10 @@
       "page_views": 40,
       "product_page_views": 35,
       "taps": 28,
-      "downloads": 17,
-      "first_time_downloads": 17,
-      "redownloads": 0,
-      "impression_to_page_view_pct": 11.83,
-      "page_view_to_download_pct": 42.5
+      "downloads": null,
+      "first_time_downloads": null,
+      "redownloads": null,
+      "impression_to_page_view_pct": 11.83
      },
      "daily": [
       {
@@ -2904,8 +2913,8 @@
        "impressions": 34,
        "page_views": 4,
        "product_page_views": 4,
-       "downloads": 1,
-       "first_time_downloads": 1,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2919,8 +2928,8 @@
        "impressions": 45,
        "page_views": 7,
        "product_page_views": 4,
-       "downloads": 3,
-       "first_time_downloads": 3,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2934,8 +2943,8 @@
        "impressions": 52,
        "page_views": 4,
        "product_page_views": 4,
-       "downloads": 2,
-       "first_time_downloads": 2,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2949,8 +2958,8 @@
        "impressions": 43,
        "page_views": 7,
        "product_page_views": 6,
-       "downloads": 3,
-       "first_time_downloads": 3,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2964,8 +2973,8 @@
        "impressions": 49,
        "page_views": 8,
        "product_page_views": 8,
-       "downloads": 5,
-       "first_time_downloads": 5,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2994,8 +3003,8 @@
        "impressions": 91,
        "page_views": 7,
        "product_page_views": 6,
-       "downloads": 3,
-       "first_time_downloads": 3,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       }
      ],
@@ -3032,6 +3041,9 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "downloads: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/7396fd44-53fc-4464-a263-37591ab2282a/segments?limit=200 (Caused by SSLError(SSLError(1, '[SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:2650)')))"
+     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -3054,7 +3066,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-09 22:29 EST",
+   "generated_at": "2026-12-10 07:52 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
