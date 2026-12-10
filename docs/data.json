@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 15:33 EST",
+ "updated_at": "2026-12-10 16:26 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2717,10 +2717,11 @@
       "page_views": 16,
       "product_page_views": 16,
       "taps": 20,
-      "downloads": null,
-      "first_time_downloads": null,
-      "redownloads": null,
-      "impression_to_page_view_pct": 11.19
+      "downloads": 11,
+      "first_time_downloads": 10,
+      "redownloads": 1,
+      "impression_to_page_view_pct": 11.19,
+      "page_view_to_download_pct": 62.5
      },
      "daily": [
       {
@@ -2734,8 +2735,8 @@
        "impressions": 25,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 2,
        "opt_in_rate_pct": null
       },
       {
@@ -2749,8 +2750,8 @@
        "impressions": 11,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 1,
        "opt_in_rate_pct": null
       },
       {
@@ -2764,8 +2765,8 @@
        "impressions": 20,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 2,
        "opt_in_rate_pct": null
       },
       {
@@ -2779,8 +2780,8 @@
        "impressions": 17,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       },
       {
@@ -2794,8 +2795,8 @@
        "impressions": 10,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       },
       {
@@ -2809,8 +2810,8 @@
        "impressions": 23,
        "page_views": 5,
        "product_page_views": 5,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 5,
+       "first_time_downloads": 5,
        "opt_in_rate_pct": null
       },
       {
@@ -2824,8 +2825,8 @@
        "impressions": 37,
        "page_views": 2,
        "product_page_views": 2,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       }
      ],
@@ -2861,10 +2862,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "downloads: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/754c6407-b3c2-4f1c-b533-264acf565b67/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -2889,8 +2887,8 @@
       "day7_pct": 19.6,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": null,
-     "installs_7d": null,
+     "deletions_7d": 0,
+     "installs_7d": 0,
      "crashes_7d": null,
      "funnel": {
       "impressions": 397,
@@ -3043,9 +3041,6 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "installs_deletes: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/01eebc98-1cf6-43c2-92e3-114c5bae6557/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -3068,7 +3063,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-10 15:33 EST",
+   "generated_at": "2026-12-10 16:26 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
