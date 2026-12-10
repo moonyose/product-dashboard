@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 08:25 EST",
+ "updated_at": "2026-12-10 09:32 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2630,7 +2630,7 @@
     "days": 60,
     "requests": 2,
     "cache_hits": 118,
-    "seconds": 1.67,
+    "seconds": 2.01,
     "latest_requested": "2026-12-09"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2879,11 +2879,15 @@
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": null,
-     "active_devices_latest": null,
-     "avg_daily_active_devices": null,
-     "avg_session_sec": null,
-     "retention": null,
+     "sessions_7d": 7,
+     "active_devices_latest": 1,
+     "avg_daily_active_devices": 1.0,
+     "avg_session_sec": 36.3,
+     "retention": {
+      "day1_pct": 22.9,
+      "day7_pct": 19.6,
+      "source": "app sessions, App Download Date, opted-in users"
+     },
      "deletions_7d": 0,
      "installs_7d": 0,
      "crashes_7d": null,
@@ -2916,9 +2920,9 @@
       },
       {
        "date": "2026-12-04",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
+       "sessions": 7,
+       "active_devices": 1,
+       "avg_session_sec": 36.3,
        "deletions": null,
        "installs": null,
        "crashes": null,
@@ -3038,9 +3042,6 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "sessions: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/065e20d1-f9a5-4d86-bcb3-e93442cda451/segments?limit=200 (Caused by SSLError(SSLError(1, '[SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:2650)')))"
-     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -3063,7 +3064,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-10 08:25 EST",
+   "generated_at": "2026-12-10 09:32 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
