@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 09:32 EST",
+ "updated_at": "2026-12-10 10:29 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -110,38 +110,6 @@
    }
   ],
   "sales": [
-   {
-    "date": "2026-12-02",
-    "apps": {
-     "6805914932": {
-      "downloads": 1,
-      "redownloads": 1,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6819824551": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 1,
-      "new_subs_paid": 0,
-      "new_subs_free": 1,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6812496973": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     }
-    }
-   },
    {
     "date": "2026-12-03",
     "apps": {
@@ -333,6 +301,38 @@
       "proceeds": 0.0
      }
     }
+   },
+   {
+    "date": "2026-12-09",
+    "apps": {
+     "6805914932": {
+      "downloads": 0,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6819824551": {
+      "downloads": 6,
+      "redownloads": 2,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6812496973": {
+      "downloads": 0,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     }
+    }
    }
   ],
   "reports": {
@@ -462,7 +462,7 @@
     "2026-12-06": "ok",
     "2026-12-07": "ok",
     "2026-12-08": "ok",
-    "2026-12-09": "pending"
+    "2026-12-09": "ok"
    },
    "event_report_days": [
     "2026-10-12",
@@ -584,7 +584,7 @@
       0,
       0,
       5,
-      null
+      0
      ],
      "redownloads": [
       0,
@@ -646,7 +646,7 @@
       2,
       0,
       0,
-      null
+      0
      ],
      "updates": [
       0,
@@ -708,7 +708,7 @@
       8,
       8,
       4,
-      null
+      1
      ],
      "launch": "2026-10-11",
      "total_first_time": 300,
@@ -776,7 +776,7 @@
       5,
       1,
       2,
-      null
+      6
      ],
      "redownloads": [
       0,
@@ -838,7 +838,7 @@
       0,
       0,
       0,
-      null
+      2
      ],
      "updates": [
       0,
@@ -900,11 +900,11 @@
       1,
       0,
       1,
-      null
+      44
      ],
      "launch": "2026-10-16",
-     "total_first_time": 425,
-     "total_redownloads": 14
+     "total_first_time": 431,
+     "total_redownloads": 16
     }
    },
    "product_types_counted": [
@@ -917,9 +917,9 @@
     "F1"
    ],
    "product_types_seen": {
-    "1F": 725,
-    "3F": 84,
-    "7F": 1376
+    "1F": 731,
+    "3F": 86,
+    "7F": 1421
    },
    "cohorts": [
     {
@@ -2630,7 +2630,7 @@
     "days": 60,
     "requests": 2,
     "cache_hits": 118,
-    "seconds": 2.01,
+    "seconds": 1.34,
     "latest_requested": "2026-12-09"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2639,8 +2639,8 @@
    "proceeds_usd": 164.97,
    "currency": "USD",
    "from": "2026-10-11",
-   "to": "2026-12-08",
-   "days": 59,
+   "to": "2026-12-09",
+   "days": 60,
    "apps": {
     "6805914932": {
      "name": "LaneSync",
@@ -3064,7 +3064,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-10 09:32 EST",
+   "generated_at": "2026-12-10 10:29 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
