@@ -1,8 +1,6 @@
 {
- "updated_at": "2026-12-11 12:29 EST",
- "errors": [
-  "StrideLab analytics: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
- ],
+ "updated_at": "2026-12-11 12:50 EST",
+ "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
   "currency": "USD",
@@ -521,11 +519,10 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
-   ],
-   "pending_days": [
+    "2026-12-09",
     "2026-12-10"
    ],
+   "pending_days": [],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -2530,13 +2527,21 @@
       "EE": 1
      },
      "conversions": 0,
-     "cancellations": 0,
-     "events": [],
+     "cancellations": 1,
+     "events": [
+      {
+       "report_date": "2026-12-10",
+       "event_date": "2026-12-10",
+       "event": "Cancel",
+       "quantity": 1,
+       "country": "EE"
+      }
+     ],
      "expected_first_charge": "2026-12-10",
      "expected_in_reports": "2026-12-11",
      "price_usd": 4.99,
      "price_local": "EST 5.99",
-     "status": "due / awaiting report"
+     "status": "cancelled"
     },
     {
      "start": "2026-12-06",
@@ -2587,16 +2592,66 @@
      "price_usd": 4.99,
      "price_local": "FRA 5.99",
      "status": "in trial"
+    },
+    {
+     "start": "2026-12-10",
+     "app_id": "6819824551",
+     "app": "StrideLab",
+     "subscription_id": "6819858281",
+     "product": "StrideLab Pro Monthly",
+     "period": "1 Month",
+     "type": "intro trial",
+     "free": true,
+     "offer_name": null,
+     "offer_code": null,
+     "trial_length": "7 Days",
+     "count": 1,
+     "countries": {
+      "US": 1
+     },
+     "conversions": 0,
+     "cancellations": 0,
+     "events": [],
+     "expected_first_charge": "2026-12-17",
+     "expected_in_reports": "2026-12-18",
+     "price_usd": 4.99,
+     "price_local": null,
+     "status": "in trial"
+    },
+    {
+     "start": "2026-12-10",
+     "app_id": "6819824551",
+     "app": "StrideLab",
+     "subscription_id": "6819859533",
+     "product": "StrideLab Pro Yearly",
+     "period": "1 Year",
+     "type": "intro trial",
+     "free": true,
+     "offer_name": null,
+     "offer_code": null,
+     "trial_length": "7 Days",
+     "count": 1,
+     "countries": {
+      "KR": 1
+     },
+     "conversions": 0,
+     "cancellations": 0,
+     "events": [],
+     "expected_first_charge": "2026-12-17",
+     "expected_in_reports": "2026-12-18",
+     "price_usd": 39.99,
+     "price_local": "KOR 66000",
+     "status": "in trial"
     }
    ],
    "next_conversion": {
-    "start": "2026-12-03",
+    "start": "2026-12-06",
     "app": "StrideLab",
     "product": "StrideLab Pro Monthly",
     "type": "intro trial",
     "count": 1,
-    "expected_first_charge": "2026-12-10",
-    "expected_in_reports": "2026-12-11",
+    "expected_first_charge": "2026-12-13",
+    "expected_in_reports": "2026-12-14",
     "trial_length": "7 Days"
    },
    "subscriptions": {
@@ -2641,7 +2696,7 @@
     "days": 61,
     "requests": 1,
     "cache_hits": 121,
-    "seconds": 0.55,
+    "seconds": 0.81,
     "latest_requested": "2026-12-10"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2879,9 +2934,183 @@
     "6819824551": {
      "id": "6819824551",
      "name": "StrideLab",
-     "status": "error",
-     "note": "ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)",
-     "request_id": "a72a1638-238a-44e6-9ce1-a22864e752dd"
+     "status": "ready",
+     "note": null,
+     "request_id": "a72a1638-238a-44e6-9ce1-a22864e752dd",
+     "access_type": "ONGOING",
+     "stopped_due_to_inactivity": false,
+     "window": {
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "days": 7
+     },
+     "opt_in_rate_pct": null,
+     "sessions_7d": 20,
+     "active_devices_latest": 1,
+     "avg_daily_active_devices": 1.0,
+     "avg_session_sec": 27.6,
+     "retention": {
+      "day1_pct": 22.9,
+      "day7_pct": 19.6,
+      "source": "app sessions, App Download Date, opted-in users"
+     },
+     "deletions_7d": 1,
+     "installs_7d": 11,
+     "crashes_7d": null,
+     "funnel": {
+      "impressions": 352,
+      "page_views": 35,
+      "product_page_views": 33,
+      "taps": 27,
+      "downloads": 24,
+      "first_time_downloads": 23,
+      "redownloads": 1,
+      "impression_to_page_view_pct": 9.94,
+      "page_view_to_download_pct": 65.71
+     },
+     "daily": [
+      {
+       "date": "2026-12-04",
+       "sessions": 7,
+       "active_devices": 1,
+       "avg_session_sec": 36.3,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 52,
+       "page_views": 4,
+       "product_page_views": 4,
+       "downloads": 2,
+       "first_time_downloads": 2,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-05",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 43,
+       "page_views": 7,
+       "product_page_views": 6,
+       "downloads": 3,
+       "first_time_downloads": 3,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-06",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 49,
+       "page_views": 8,
+       "product_page_views": 8,
+       "downloads": 5,
+       "first_time_downloads": 5,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-07",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 24,
+       "page_views": 3,
+       "product_page_views": 3,
+       "downloads": null,
+       "first_time_downloads": null,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-08",
+       "sessions": 13,
+       "active_devices": 1,
+       "avg_session_sec": 22.9,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 91,
+       "page_views": 7,
+       "product_page_views": 6,
+       "downloads": 3,
+       "first_time_downloads": 3,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-09",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": 93,
+       "page_views": 6,
+       "product_page_views": 6,
+       "downloads": 2,
+       "first_time_downloads": 2,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-10",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": 1,
+       "installs": 11,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 9,
+       "first_time_downloads": 8,
+       "opt_in_rate_pct": null
+      }
+     ],
+     "reports_found": [
+      {
+       "kind": "downloads",
+       "name": "App Downloads Standard",
+       "category": "COMMERCE"
+      },
+      {
+       "kind": "installs_deletes",
+       "name": "App Store Installation and Deletion Standard",
+       "category": "APP_USAGE"
+      },
+      {
+       "kind": "sessions",
+       "name": "App Sessions Standard",
+       "category": "APP_USAGE"
+      },
+      {
+       "kind": "discovery",
+       "name": "App Store Discovery and Engagement Standard",
+       "category": "APP_STORE_ENGAGEMENT"
+      },
+      {
+       "kind": "crashes",
+       "name": "App Crashes",
+       "category": "APP_USAGE"
+      },
+      {
+       "kind": "opt_in",
+       "name": "App Opt In",
+       "category": "APP_USAGE"
+      }
+     ],
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "opt_in: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     ]
     }
    },
    "requests": {
@@ -2902,7 +3131,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-11 12:29 EST",
+   "generated_at": "2026-12-11 12:50 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
