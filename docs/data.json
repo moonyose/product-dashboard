@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 12:49 EST",
+ "updated_at": "2026-12-13 13:25 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2765,7 +2765,7 @@
     "days": 63,
     "requests": 1,
     "cache_hits": 125,
-    "seconds": 0.56,
+    "seconds": 0.58,
     "latest_requested": "2026-12-12"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3014,17 +3014,13 @@
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": 24,
-     "active_devices_latest": 1,
-     "avg_daily_active_devices": 1.0,
-     "avg_session_sec": 38.7,
-     "retention": {
-      "day1_pct": 22.9,
-      "day7_pct": 14.3,
-      "source": "app sessions, App Download Date, opted-in users"
-     },
-     "deletions_7d": null,
-     "installs_7d": null,
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
+     "retention": null,
+     "deletions_7d": 3,
+     "installs_7d": 59,
      "crashes_7d": null,
      "funnel": {
       "impressions": 567,
@@ -3070,9 +3066,9 @@
       },
       {
        "date": "2026-12-08",
-       "sessions": 13,
-       "active_devices": 1,
-       "avg_session_sec": 22.9,
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
        "deletions": null,
        "installs": null,
        "crashes": null,
@@ -3100,11 +3096,11 @@
       },
       {
        "date": "2026-12-10",
-       "sessions": 11,
-       "active_devices": 1,
-       "avg_session_sec": 57.3,
-       "deletions": null,
-       "installs": null,
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": 1,
+       "installs": 11,
        "crashes": null,
        "impressions": 167,
        "page_views": 11,
@@ -3118,8 +3114,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 32,
        "crashes": null,
        "impressions": 143,
        "page_views": 4,
@@ -3133,8 +3129,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 16,
        "crashes": null,
        "impressions": null,
        "page_views": null,
@@ -3178,7 +3174,7 @@
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
      "kind_errors": [
-      "installs_deletes: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
+      "sessions: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/4f5fa6a6-801c-4c9d-be42-2f50823182c7/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
      ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
@@ -3202,7 +3198,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-13 12:49 EST",
+   "generated_at": "2026-12-13 13:25 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
