@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 21:31 EST",
+ "updated_at": "2026-12-12 22:27 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2706,7 +2706,7 @@
     "days": 62,
     "requests": 1,
     "cache_hits": 123,
-    "seconds": 0.49,
+    "seconds": 0.48,
     "latest_requested": "2026-12-11"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2794,11 +2794,10 @@
       "page_views": 22,
       "product_page_views": 21,
       "taps": 29,
-      "downloads": 16,
-      "first_time_downloads": 16,
-      "redownloads": 0,
-      "impression_to_page_view_pct": 11.0,
-      "page_view_to_download_pct": 72.73
+      "downloads": null,
+      "first_time_downloads": null,
+      "redownloads": null,
+      "impression_to_page_view_pct": 11.0
      },
      "daily": [
       {
@@ -2812,8 +2811,8 @@
        "impressions": 20,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": 2,
-       "first_time_downloads": 2,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2827,8 +2826,8 @@
        "impressions": 17,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2842,8 +2841,8 @@
        "impressions": 10,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2857,8 +2856,8 @@
        "impressions": 23,
        "page_views": 5,
        "product_page_views": 5,
-       "downloads": 5,
-       "first_time_downloads": 5,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2872,8 +2871,8 @@
        "impressions": 37,
        "page_views": 2,
        "product_page_views": 2,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2887,8 +2886,8 @@
        "impressions": 35,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": 2,
-       "first_time_downloads": 2,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2902,8 +2901,8 @@
        "impressions": 58,
        "page_views": 7,
        "product_page_views": 6,
-       "downloads": 7,
-       "first_time_downloads": 7,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       }
      ],
@@ -2939,7 +2938,10 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "downloads: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     ]
     },
     "6819824551": {
      "id": "6819824551",
@@ -2964,8 +2966,8 @@
       "day7_pct": 14.3,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": 2,
-     "installs_7d": 43,
+     "deletions_7d": null,
+     "installs_7d": null,
      "crashes_7d": null,
      "funnel": {
       "impressions": 610,
@@ -3059,8 +3061,8 @@
        "sessions": 10,
        "active_devices": 1,
        "avg_session_sec": 47.4,
-       "deletions": 1,
-       "installs": 11,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 167,
        "page_views": 11,
@@ -3074,8 +3076,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 32,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 143,
        "page_views": 4,
@@ -3119,8 +3121,10 @@
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
      "kind_errors": [
-      "opt_in: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/2c3972fe-9a93-468d-9614-d950d617de0e/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+      "installs_deletes: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
+     ],
+     "opt_in_users_7d": 0,
+     "opt_in_downloaders_7d": 0
     }
    },
    "requests": {
@@ -3141,7 +3145,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-12 21:31 EST",
+   "generated_at": "2026-12-12 22:27 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
