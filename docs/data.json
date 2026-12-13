@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 11:31 EST",
+ "updated_at": "2026-12-13 12:29 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2763,9 +2763,9 @@
    },
    "stats": {
     "days": 63,
-    "requests": 2,
-    "cache_hits": 124,
-    "seconds": 2.41,
+    "requests": 1,
+    "cache_hits": 125,
+    "seconds": 0.76,
     "latest_requested": "2026-12-12"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2835,8 +2835,8 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-12-06",
-      "end": "2026-12-12",
+      "start": "2026-12-05",
+      "end": "2026-12-11",
       "days": 7
      },
      "opt_in_rate_pct": null,
@@ -2846,20 +2846,34 @@
      "avg_session_sec": null,
      "retention": null,
      "deletions_7d": 1,
-     "installs_7d": 4,
+     "installs_7d": 12,
      "crashes_7d": 0,
      "funnel": {
-      "impressions": 180,
-      "page_views": 19,
-      "product_page_views": 18,
-      "taps": 27,
-      "downloads": 16,
-      "first_time_downloads": 16,
-      "redownloads": 0,
-      "impression_to_page_view_pct": 10.56,
-      "page_view_to_download_pct": 84.21
+      "impressions": 200,
+      "page_views": 22,
+      "product_page_views": 21,
+      "taps": 29,
+      "downloads": null,
+      "first_time_downloads": null,
+      "redownloads": null,
+      "impression_to_page_view_pct": 11.0
      },
      "daily": [
+      {
+       "date": "2026-12-05",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": 0,
+       "installs": 8,
+       "crashes": null,
+       "impressions": 20,
+       "page_views": 3,
+       "product_page_views": 3,
+       "downloads": null,
+       "first_time_downloads": null,
+       "opt_in_rate_pct": null
+      },
       {
        "date": "2026-12-06",
        "sessions": null,
@@ -2871,8 +2885,8 @@
        "impressions": 17,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2886,8 +2900,8 @@
        "impressions": 10,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2901,8 +2915,8 @@
        "impressions": 23,
        "page_views": 5,
        "product_page_views": 5,
-       "downloads": 5,
-       "first_time_downloads": 5,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2916,8 +2930,8 @@
        "impressions": 37,
        "page_views": 2,
        "product_page_views": 2,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2931,8 +2945,8 @@
        "impressions": 35,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": 2,
-       "first_time_downloads": 2,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -2946,23 +2960,8 @@
        "impressions": 58,
        "page_views": 7,
        "product_page_views": 6,
-       "downloads": 7,
-       "first_time_downloads": 7,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-12-12",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
-       "downloads": 2,
-       "first_time_downloads": 2,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       }
      ],
@@ -2998,7 +2997,10 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "downloads: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
+     ]
     },
     "6819824551": {
      "id": "6819824551",
@@ -3199,7 +3201,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-13 11:31 EST",
+   "generated_at": "2026-12-13 12:29 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
