@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 19:27 EST",
+ "updated_at": "2026-12-13 20:25 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2998,10 +2998,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "sessions: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -3026,8 +3023,8 @@
       "day7_pct": 14.3,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": 3,
-     "installs_7d": 59,
+     "deletions_7d": null,
+     "installs_7d": null,
      "crashes_7d": null,
      "funnel": {
       "impressions": 663,
@@ -3106,8 +3103,8 @@
        "sessions": 11,
        "active_devices": 1,
        "avg_session_sec": 57.3,
-       "deletions": 1,
-       "installs": 11,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 167,
        "page_views": 11,
@@ -3121,8 +3118,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 32,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 143,
        "page_views": 4,
@@ -3136,8 +3133,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": 1,
-       "installs": 16,
+       "deletions": null,
+       "installs": null,
        "crashes": null,
        "impressions": 96,
        "page_views": 4,
@@ -3181,8 +3178,10 @@
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
      "kind_errors": [
-      "opt_in: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-     ]
+      "installs_deletes: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
+     ],
+     "opt_in_users_7d": 0,
+     "opt_in_downloaders_7d": 0
     }
    },
    "requests": {
@@ -3203,7 +3202,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-13 19:27 EST",
+   "generated_at": "2026-12-13 20:26 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
