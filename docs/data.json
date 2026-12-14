@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 20:25 EST",
+ "updated_at": "2026-12-13 21:26 EST",
  "errors": [],
  "meta": {
   "account_timezone": "America/Los_Angeles",
@@ -2765,7 +2765,7 @@
     "days": 63,
     "requests": 1,
     "cache_hits": 125,
-    "seconds": 0.53,
+    "seconds": 0.58,
     "latest_requested": "2026-12-12"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3023,8 +3023,8 @@
       "day7_pct": 14.3,
       "source": "app sessions, App Download Date, opted-in users"
      },
-     "deletions_7d": null,
-     "installs_7d": null,
+     "deletions_7d": 3,
+     "installs_7d": 59,
      "crashes_7d": null,
      "funnel": {
       "impressions": 663,
@@ -3103,8 +3103,8 @@
        "sessions": 11,
        "active_devices": 1,
        "avg_session_sec": 57.3,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 11,
        "crashes": null,
        "impressions": 167,
        "page_views": 11,
@@ -3118,8 +3118,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 32,
        "crashes": null,
        "impressions": 143,
        "page_views": 4,
@@ -3133,8 +3133,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 16,
        "crashes": null,
        "impressions": 96,
        "page_views": 4,
@@ -3177,9 +3177,6 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "installs_deletes: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
-     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -3202,7 +3199,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-13 20:26 EST",
+   "generated_at": "2026-12-13 21:26 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
