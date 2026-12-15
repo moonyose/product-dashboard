@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-14 21:26 EST",
+ "updated_at": "2026-12-14 22:33 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Monday, 14-Dec-26 18:26:32 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Monday, 14-Dec-26 19:33:27 PST."
  ],
  "meta": null,
  "asc": {
@@ -2784,8 +2784,8 @@
      "avg_daily_active_devices": null,
      "avg_session_sec": null,
      "retention": null,
-     "deletions_7d": 0,
-     "installs_7d": 0,
+     "deletions_7d": null,
+     "installs_7d": null,
      "crashes_7d": 0,
      "funnel": {
       "impressions": 291,
@@ -2937,7 +2937,10 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "installs_deletes: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/e821fd9c-18e3-4cb8-8b2f-8b60f8810a3f/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+     ]
     },
     "6819824551": {
      "id": "6819824551",
@@ -3138,7 +3141,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-14 21:26 EST",
+   "generated_at": "2026-12-14 22:33 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
