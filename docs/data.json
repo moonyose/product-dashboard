@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-14 22:33 EST",
+ "updated_at": "2026-12-15 07:51 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Monday, 14-Dec-26 19:33:27 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Tuesday, 15-Dec-26 04:51:54 PST."
  ],
  "meta": null,
  "asc": {
@@ -262,7 +262,7 @@
   "reports": {
    "range": [
     "2026-10-11",
-    "2026-12-13"
+    "2026-12-14"
    ],
    "dates": [
     "2026-10-11",
@@ -328,7 +328,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
    "sales_status": {
     "2026-10-11": "ok",
@@ -394,7 +395,8 @@
     "2026-12-10": "ok",
     "2026-12-11": "ok",
     "2026-12-12": "ok",
-    "2026-12-13": "ok"
+    "2026-12-13": "ok",
+    "2026-12-14": "pending"
    },
    "event_report_days": [
     "2026-10-12",
@@ -454,7 +456,9 @@
     "2026-12-12",
     "2026-12-13"
    ],
-   "pending_days": [],
+   "pending_days": [
+    "2026-12-14"
+   ],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -522,7 +526,8 @@
       4,
       5,
       3,
-      3
+      3,
+      null
      ],
      "redownloads": [
       0,
@@ -588,7 +593,8 @@
       1,
       2,
       0,
-      1
+      1,
+      null
      ],
      "updates": [
       0,
@@ -654,7 +660,8 @@
       1,
       2,
       4,
-      0
+      0,
+      null
      ],
      "launch": "2026-10-11",
      "total_first_time": 315,
@@ -726,7 +733,8 @@
       4,
       2,
       7,
-      6
+      6,
+      null
      ],
      "redownloads": [
       0,
@@ -792,7 +800,8 @@
       1,
       0,
       1,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -858,7 +867,8 @@
       122,
       6,
       13,
-      8
+      8,
+      null
      ],
      "launch": "2026-10-16",
      "total_first_time": 450,
@@ -2701,11 +2711,11 @@
     }
    },
    "stats": {
-    "days": 64,
-    "requests": 0,
+    "days": 65,
+    "requests": 2,
     "cache_hits": 128,
-    "seconds": 0.02,
-    "latest_requested": "2026-12-13"
+    "seconds": 1.22,
+    "latest_requested": "2026-12-14"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
   },
@@ -2784,8 +2794,8 @@
      "avg_daily_active_devices": null,
      "avg_session_sec": null,
      "retention": null,
-     "deletions_7d": null,
-     "installs_7d": null,
+     "deletions_7d": 0,
+     "installs_7d": 0,
      "crashes_7d": 0,
      "funnel": {
       "impressions": 291,
@@ -2937,10 +2947,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "installs_deletes: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/e821fd9c-18e3-4cb8-8b2f-8b60f8810a3f/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -2951,55 +2958,36 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-12-07",
-      "end": "2026-12-13",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": 25,
-     "active_devices_latest": 1,
-     "avg_daily_active_devices": 1.0,
-     "avg_session_sec": 40.4,
-     "retention": {
-      "day1_pct": 27.1,
-      "day7_pct": null,
-      "source": "app sessions, App Download Date, opted-in users"
-     },
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
+     "retention": null,
      "deletions_7d": 6,
      "installs_7d": 68,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 749,
-      "page_views": 57,
-      "product_page_views": 55,
-      "taps": 53,
-      "downloads": 27,
-      "first_time_downloads": 26,
+      "impressions": 725,
+      "page_views": 54,
+      "product_page_views": 52,
+      "taps": 49,
+      "downloads": 31,
+      "first_time_downloads": 30,
       "redownloads": 1,
-      "impression_to_page_view_pct": 7.61,
-      "page_view_to_download_pct": 45.61
+      "impression_to_page_view_pct": 7.45,
+      "page_view_to_download_pct": 55.56
      },
      "daily": [
       {
-       "date": "2026-12-07",
+       "date": "2026-12-08",
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": 24,
-       "page_views": 3,
-       "product_page_views": 3,
-       "downloads": null,
-       "first_time_downloads": null,
-       "opt_in_rate_pct": null
-      },
-      {
-       "date": "2026-12-08",
-       "sessions": 13,
-       "active_devices": 1,
-       "avg_session_sec": 22.9,
        "deletions": null,
        "installs": null,
        "crashes": null,
@@ -3027,9 +3015,9 @@
       },
       {
        "date": "2026-12-10",
-       "sessions": 12,
-       "active_devices": 1,
-       "avg_session_sec": 59.3,
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
        "deletions": 1,
        "installs": 11,
        "crashes": null,
@@ -3084,6 +3072,21 @@
        "downloads": 8,
        "first_time_downloads": 8,
        "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-14",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 4,
+       "first_time_downloads": 4,
+       "opt_in_rate_pct": null
       }
      ],
      "reports_found": [
@@ -3119,6 +3122,9 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "sessions: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/9e44d563-0f20-441f-b53c-785845aed89e/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -3141,7 +3147,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-14 22:33 EST",
+   "generated_at": "2026-12-15 07:51 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
