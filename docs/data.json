@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-15 17:34 EST",
+ "updated_at": "2026-12-15 18:30 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Tuesday, 15-Dec-26 14:34:27 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Tuesday, 15-Dec-26 15:30:08 PST."
  ],
  "meta": null,
  "asc": {
@@ -2738,7 +2738,7 @@
     "days": 65,
     "requests": 0,
     "cache_hits": 130,
-    "seconds": 0.01,
+    "seconds": 0.02,
     "latest_requested": "2026-12-14"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2987,15 +2987,11 @@
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": 25,
-     "active_devices_latest": 1,
-     "avg_daily_active_devices": 1.0,
-     "avg_session_sec": 40.4,
-     "retention": {
-      "day1_pct": 27.1,
-      "day7_pct": null,
-      "source": "app sessions, App Download Date, opted-in users"
-     },
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
+     "retention": null,
      "deletions_7d": 6,
      "installs_7d": 68,
      "crashes_7d": null,
@@ -3013,9 +3009,9 @@
      "daily": [
       {
        "date": "2026-12-08",
-       "sessions": 13,
-       "active_devices": 1,
-       "avg_session_sec": 22.9,
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
        "deletions": null,
        "installs": null,
        "crashes": null,
@@ -3043,9 +3039,9 @@
       },
       {
        "date": "2026-12-10",
-       "sessions": 12,
-       "active_devices": 1,
-       "avg_session_sec": 59.3,
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
        "deletions": 1,
        "installs": 11,
        "crashes": null,
@@ -3150,6 +3146,9 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "sessions: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
     }
@@ -3172,7 +3171,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-15 17:34 EST",
+   "generated_at": "2026-12-15 18:30 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
