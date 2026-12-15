@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-15 12:26 EST",
+ "updated_at": "2026-12-15 12:48 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Tuesday, 15-Dec-26 09:26:33 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Tuesday, 15-Dec-26 09:48:42 PST."
  ],
  "meta": null,
  "asc": {
@@ -2808,8 +2808,8 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-12-07",
-      "end": "2026-12-13",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
       "days": 7
      },
      "opt_in_rate_pct": null,
@@ -2822,31 +2822,17 @@
      "installs_7d": 0,
      "crashes_7d": 0,
      "funnel": {
-      "impressions": 291,
-      "page_views": 26,
-      "product_page_views": 24,
+      "impressions": 281,
+      "page_views": 25,
+      "product_page_views": 23,
       "taps": 39,
-      "downloads": null,
-      "first_time_downloads": null,
-      "redownloads": null,
-      "impression_to_page_view_pct": 8.93
+      "downloads": 21,
+      "first_time_downloads": 21,
+      "redownloads": 0,
+      "impression_to_page_view_pct": 8.9,
+      "page_view_to_download_pct": 84.0
      },
      "daily": [
-      {
-       "date": "2026-12-07",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": 10,
-       "page_views": 1,
-       "product_page_views": 1,
-       "downloads": null,
-       "first_time_downloads": null,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-12-08",
        "sessions": null,
@@ -2858,8 +2844,8 @@
        "impressions": 23,
        "page_views": 5,
        "product_page_views": 5,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 5,
+       "first_time_downloads": 5,
        "opt_in_rate_pct": null
       },
       {
@@ -2873,8 +2859,8 @@
        "impressions": 37,
        "page_views": 2,
        "product_page_views": 2,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 0,
+       "first_time_downloads": 0,
        "opt_in_rate_pct": null
       },
       {
@@ -2888,8 +2874,8 @@
        "impressions": 35,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 2,
        "opt_in_rate_pct": null
       },
       {
@@ -2903,8 +2889,8 @@
        "impressions": 58,
        "page_views": 7,
        "product_page_views": 6,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 7,
+       "first_time_downloads": 7,
        "opt_in_rate_pct": null
       },
       {
@@ -2918,8 +2904,8 @@
        "impressions": 49,
        "page_views": 3,
        "product_page_views": 3,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 2,
+       "first_time_downloads": 2,
        "opt_in_rate_pct": null
       },
       {
@@ -2933,8 +2919,23 @@
        "impressions": 79,
        "page_views": 5,
        "product_page_views": 4,
-       "downloads": null,
-       "first_time_downloads": null,
+       "downloads": 4,
+       "first_time_downloads": 4,
+       "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-14",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 1,
+       "first_time_downloads": 1,
        "opt_in_rate_pct": null
       }
      ],
@@ -2970,10 +2971,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "downloads: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/d3d6228d-8f0c-48a5-90ad-b968f8ed64d3/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -2989,17 +2987,13 @@
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": 25,
-     "active_devices_latest": 1,
-     "avg_daily_active_devices": 1.0,
-     "avg_session_sec": 40.4,
-     "retention": {
-      "day1_pct": 27.1,
-      "day7_pct": null,
-      "source": "app sessions, App Download Date, opted-in users"
-     },
-     "deletions_7d": null,
-     "installs_7d": null,
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
+     "retention": null,
+     "deletions_7d": 6,
+     "installs_7d": 68,
      "crashes_7d": null,
      "funnel": {
       "impressions": 725,
@@ -3015,9 +3009,9 @@
      "daily": [
       {
        "date": "2026-12-08",
-       "sessions": 13,
-       "active_devices": 1,
-       "avg_session_sec": 22.9,
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
        "deletions": null,
        "installs": null,
        "crashes": null,
@@ -3045,11 +3039,11 @@
       },
       {
        "date": "2026-12-10",
-       "sessions": 12,
-       "active_devices": 1,
-       "avg_session_sec": 59.3,
-       "deletions": null,
-       "installs": null,
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": 1,
+       "installs": 11,
        "crashes": null,
        "impressions": 167,
        "page_views": 11,
@@ -3063,8 +3057,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 32,
        "crashes": null,
        "impressions": 143,
        "page_views": 4,
@@ -3078,8 +3072,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 1,
+       "installs": 16,
        "crashes": null,
        "impressions": 96,
        "page_views": 4,
@@ -3093,8 +3087,8 @@
        "sessions": null,
        "active_devices": null,
        "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
+       "deletions": 3,
+       "installs": 9,
        "crashes": null,
        "impressions": 135,
        "page_views": 22,
@@ -3153,7 +3147,7 @@
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
      "kind_errors": [
-      "installs_deletes: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "sessions: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/9b75ff3e-4393-4d2b-8d4a-53b8813f06cd/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
      ],
      "opt_in_users_7d": 0,
      "opt_in_downloaders_7d": 0
@@ -3177,7 +3171,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-15 12:26 EST",
+   "generated_at": "2026-12-15 12:48 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
