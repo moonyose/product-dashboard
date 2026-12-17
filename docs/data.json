@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17 11:26 EST",
+ "updated_at": "2026-12-17 12:30 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Thursday, 17-Dec-26 08:26:17 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Thursday, 17-Dec-26 09:30:59 PST."
  ],
  "meta": null,
  "asc": {
@@ -460,11 +460,10 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
-   ],
-   "pending_days": [
+    "2026-12-15",
     "2026-12-16"
    ],
+   "pending_days": [],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -1712,13 +1711,20 @@
      "countries": {
       "AU": 1
      },
-     "conversions": 1,
+     "conversions": 2,
      "cancellations": 0,
      "events": [
       {
        "report_date": "2026-11-16",
        "event_date": "2026-11-16",
        "event": "Paid Subscription from Introductory Offer",
+       "quantity": 1,
+       "country": "AU"
+      },
+      {
+       "report_date": "2026-12-16",
+       "event_date": "2026-12-16",
+       "event": "Renew",
        "quantity": 1,
        "country": "AU"
       }
@@ -2803,6 +2809,32 @@
      "price_usd": 4.99,
      "price_local": null,
      "status": "in trial"
+    },
+    {
+     "start": "2026-12-16",
+     "app_id": "6819824551",
+     "app": "StrideLab",
+     "subscription_id": "6819858281",
+     "product": "StrideLab Pro Monthly",
+     "period": "1 Month",
+     "type": "intro trial",
+     "free": true,
+     "offer_name": null,
+     "offer_code": null,
+     "trial_length": "7 Days",
+     "count": 2,
+     "countries": {
+      "US": 1,
+      "GR": 1
+     },
+     "conversions": 0,
+     "cancellations": 0,
+     "events": [],
+     "expected_first_charge": "2026-12-23",
+     "expected_in_reports": "2026-12-24",
+     "price_usd": 4.99,
+     "price_local": "GRC 5.99",
+     "status": "in trial"
     }
    ],
    "next_conversion": {
@@ -2857,7 +2889,7 @@
     "days": 67,
     "requests": 1,
     "cache_hits": 133,
-    "seconds": 0.65,
+    "seconds": 4.92,
     "latest_requested": "2026-12-16"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3278,9 +3310,8 @@
       }
      ],
      "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "opt_in: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/23f23a7c-5b37-4ee0-997c-fb9ca5898516/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
-     ]
+     "opt_in_users_7d": 0,
+     "opt_in_downloaders_7d": 0
     }
    },
    "requests": {
@@ -3301,7 +3332,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-17 11:26 EST",
+   "generated_at": "2026-12-17 12:31 EST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
