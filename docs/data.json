@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21 09:37 EST",
+ "updated_at": "2026-12-21 10:34 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Monday, 21-Dec-26 06:37:16 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Monday, 21-Dec-26 07:34:45 PST."
  ],
  "meta": null,
  "asc": {
@@ -34,38 +34,6 @@
    }
   ],
   "sales": [
-   {
-    "date": "2026-12-13",
-    "apps": {
-     "6805914932": {
-      "downloads": 3,
-      "redownloads": 1,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6819824551": {
-      "downloads": 6,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6812496973": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     }
-    }
-   },
    {
     "date": "2026-12-14",
     "apps": {
@@ -257,6 +225,38 @@
       "proceeds": 0.0
      }
     }
+   },
+   {
+    "date": "2026-12-20",
+    "apps": {
+     "6805914932": {
+      "downloads": 3,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6819824551": {
+      "downloads": 7,
+      "redownloads": 0,
+      "new_subs": 2,
+      "new_subs_paid": 0,
+      "new_subs_free": 2,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6812496973": {
+      "downloads": 0,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     }
+    }
    }
   ],
   "reports": {
@@ -408,7 +408,7 @@
     "2026-12-17": "ok",
     "2026-12-18": "ok",
     "2026-12-19": "ok",
-    "2026-12-20": "pending"
+    "2026-12-20": "ok"
    },
    "event_report_days": [
     "2026-10-12",
@@ -550,7 +550,7 @@
       2,
       2,
       3,
-      null
+      3
      ],
      "redownloads": [
       0,
@@ -623,7 +623,7 @@
       2,
       1,
       2,
-      null
+      0
      ],
      "updates": [
       0,
@@ -696,10 +696,10 @@
       1,
       2,
       2,
-      null
+      0
      ],
      "launch": "2026-10-11",
-     "total_first_time": 331,
+     "total_first_time": 334,
      "total_redownloads": 80
     },
     "6819824551": {
@@ -775,7 +775,7 @@
       5,
       2,
       4,
-      null
+      7
      ],
      "redownloads": [
       0,
@@ -848,7 +848,7 @@
       1,
       1,
       0,
-      null
+      0
      ],
      "updates": [
       0,
@@ -921,10 +921,10 @@
       0,
       2,
       2,
-      null
+      0
      ],
      "launch": "2026-10-16",
-     "total_first_time": 477,
+     "total_first_time": 484,
      "total_redownloads": 21
     }
    },
@@ -938,7 +938,7 @@
     "F1"
    ],
    "product_types_seen": {
-    "1F": 808,
+    "1F": 818,
     "3F": 101,
     "7F": 1595
    },
@@ -2974,7 +2974,7 @@
     "days": 71,
     "requests": 2,
     "cache_hits": 140,
-    "seconds": 1.62,
+    "seconds": 1.36,
     "latest_requested": "2026-12-20"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -2983,8 +2983,8 @@
    "proceeds_usd": 168.22,
    "currency": "USD",
    "from": "2026-10-11",
-   "to": "2026-12-19",
-   "days": 70,
+   "to": "2026-12-20",
+   "days": 71,
    "apps": {
     "6805914932": {
      "name": "LaneSync",
@@ -3417,7 +3417,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-21 10:37 AST",
+   "generated_at": "2026-12-21 11:34 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
