@@ -1,9 +1,8 @@
 {
- "updated_at": "2026-12-20 18:47 EST",
+ "updated_at": "2026-12-20 22:28 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Sunday, 20-Dec-26 15:47:09 PST.",
-  "asc_reports SUBEVT: fetch failed for 2026-12-18 (error:SSLError)",
-  "LaneSync analytics: list analyticsReportRequests failed: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/apps/6805914932/analyticsReportRequests?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Sunday, 20-Dec-26 19:28:05 PST.",
+  "LaneSync analytics: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportRequests/69bd9a41-cc00-442a-906c-f2caedc19f1e/reports?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
   "StrideLab analytics: list analyticsReportRequests failed: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/apps/6819824551/analyticsReportRequests?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
  ],
  "meta": null,
@@ -26,8 +25,10 @@
    {
     "id": "6812496973",
     "name": "Miami Beach Transit Tracker",
-    "error": "HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/apps/6812496973/appStoreVersions?limit=3 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
-    "icon_error": "HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/apps/6812496973/builds?limit=1&fields%5Bbuilds%5D=iconAssetToken (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+    "version": "1.0",
+    "state": "PREPARE_FOR_SUBMISSION",
+    "created": "2026-09-15T12:51:58-07:00",
+    "icon": "icons/app_6812496973.png"
    }
   ],
   "sales": [
@@ -468,7 +469,9 @@
     "2026-12-17",
     "2026-12-19"
    ],
-   "pending_days": [],
+   "pending_days": [
+    "2026-12-18"
+   ],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -2961,7 +2964,7 @@
     "days": 70,
     "requests": 1,
     "cache_hits": 139,
-    "seconds": 80.97,
+    "seconds": 0.53,
     "latest_requested": "2026-12-19"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3035,9 +3038,8 @@
      "id": "6805914932",
      "name": "LaneSync",
      "status": "error",
-     "note": "list analyticsReportRequests failed: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/apps/6805914932/analyticsReportRequests?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
-     "permission_error": false,
-     "request_id": null
+     "note": "SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportRequests/69bd9a41-cc00-442a-906c-f2caedc19f1e/reports?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+     "request_id": "69bd9a41-cc00-442a-906c-f2caedc19f1e"
     },
     "6819824551": {
      "id": "6819824551",
@@ -3051,11 +3053,11 @@
    "requests": {
     "6805914932": {
      "name": "LaneSync",
-     "request_id": null,
+     "request_id": "69bd9a41-cc00-442a-906c-f2caedc19f1e",
      "created_this_run": false,
-     "access_type": null,
-     "stopped_due_to_inactivity": null,
-     "error": "list analyticsReportRequests failed: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/apps/6805914932/analyticsReportRequests?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+     "access_type": "ONGOING",
+     "stopped_due_to_inactivity": false,
+     "error": null
     },
     "6819824551": {
      "name": "StrideLab",
@@ -3066,7 +3068,7 @@
      "error": "list analyticsReportRequests failed: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/apps/6819824551/analyticsReportRequests?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
     }
    },
-   "generated_at": "2026-12-20 19:54 AST",
+   "generated_at": "2026-12-20 23:32 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
