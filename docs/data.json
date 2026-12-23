@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23 12:26 EST",
+ "updated_at": "2026-12-23 12:51 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Wednesday, 23-Dec-26 09:26:12 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Wednesday, 23-Dec-26 09:51:55 PST."
  ],
  "meta": null,
  "asc": {
@@ -3078,9 +3078,9 @@
    },
    "stats": {
     "days": 73,
-    "requests": 1,
-    "cache_hits": 145,
-    "seconds": 0.99,
+    "requests": 0,
+    "cache_hits": 146,
+    "seconds": 0.03,
     "latest_requested": "2026-12-22"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3173,13 +3173,15 @@
      "installs_7d": 0,
      "crashes_7d": 0,
      "funnel": {
-      "impressions": null,
-      "page_views": null,
-      "product_page_views": null,
-      "taps": null,
+      "impressions": 444,
+      "page_views": 29,
+      "product_page_views": 28,
+      "taps": 29,
       "downloads": 21,
       "first_time_downloads": 19,
-      "redownloads": 2
+      "redownloads": 2,
+      "impression_to_page_view_pct": 6.53,
+      "page_view_to_download_pct": 65.52
      },
      "daily": [
       {
@@ -3190,9 +3192,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 66,
+       "page_views": 6,
+       "product_page_views": 6,
        "downloads": 5,
        "first_time_downloads": 5,
        "opt_in_rate_pct": null
@@ -3205,9 +3207,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 72,
+       "page_views": 10,
+       "product_page_views": 10,
        "downloads": 3,
        "first_time_downloads": 2,
        "opt_in_rate_pct": null
@@ -3220,9 +3222,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 70,
+       "page_views": 3,
+       "product_page_views": 3,
        "downloads": 2,
        "first_time_downloads": 2,
        "opt_in_rate_pct": null
@@ -3235,9 +3237,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 68,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 1,
        "first_time_downloads": 1,
        "opt_in_rate_pct": null
@@ -3250,9 +3252,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 92,
+       "page_views": 6,
+       "product_page_views": 6,
        "downloads": 4,
        "first_time_downloads": 4,
        "opt_in_rate_pct": null
@@ -3265,9 +3267,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 76,
+       "page_views": 4,
+       "product_page_views": 3,
        "downloads": 1,
        "first_time_downloads": 1,
        "opt_in_rate_pct": null
@@ -3320,10 +3322,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "discovery: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -3524,7 +3523,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-23 13:26 AST",
+   "generated_at": "2026-12-23 13:51 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
