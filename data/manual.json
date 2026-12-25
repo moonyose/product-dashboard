@@ -1,159 +1,159 @@
 {
-  "apple_ads": {
-    "as_of": "2026-10-26",
-    "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Nov 8 sign-in blocked",
-    "note": "Apple reports in UTC, ~3h delay. Nov 3\u20138 morning reads failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read).",
-    "campaigns": [
-      {
-        "name": "LaneSync - US - Search",
-        "app_id": "6805914932",
-        "status": "Running",
-        "bid_strategy": "Maximize Conversions",
-        "target_cpa": 3.0,
-        "daily_budget": 90.0,
-        "placement": "US Search Results",
-        "last_7d": {
-          "spend": 107.69,
-          "impressions": 4109,
-          "taps": 109,
-          "ttr_pct": 2.65,
-          "installs": 38,
-          "tap_through_installs": 37,
-          "cpa": 2.83,
-          "cpt": 0.99,
-          "cpm": 26.21,
-          "cr_pct": 34.86
-        },
-        "lifetime": null,
-        "last_7d_spend": 107.69,
-        "last_7d_impressions": 4109
-      },
-      {
-        "name": "StrideLab - US - Search",
-        "app_id": "6819824551",
-        "status": "Running",
-        "bid_strategy": "Maximize Conversions",
-        "target_cpa": 3.0,
-        "daily_budget": 90.0,
-        "placement": "US Search Results",
-        "created": "2026-10-22",
-        "last_7d": {
-          "spend": 44.38,
-          "impressions": 2580,
-          "taps": 65,
-          "ttr_pct": 2.52,
-          "installs": 19,
-          "tap_through_installs": 18,
-          "cpa": 2.34,
-          "cpt": 0.68,
-          "cpm": 17.2,
-          "cr_pct": 29.23
-        },
-        "lifetime": null,
-        "last_7d_spend": 44.38,
-        "last_7d_impressions": 2580
-      }
-    ],
-    "period": "Last 7 days",
-    "totals_7d": {
-      "spend": 152.07,
-      "impressions": 6689,
-      "taps": 174,
-      "installs": 57,
-      "ttr_pct": 2.6,
-      "cpa": 2.67
-    }
-  },
-  "roblox": {
-    "period": "last 7 days (and 28d noted where captured)",
-    "source": "manual (browser) Creator Engagement Last 7 days, read Nov 8 morning",
-    "as_of": "2026-11-08",
-    "games": [
-      {
-        "name": "Crash a Car",
-        "universe_id": 10769917513,
-        "avg_playtime_min": 7.0,
-        "avg_playtime_change_pct": 95.5,
-        "dau": 0,
-        "dau_change_pct": -85.4,
-        "sessions_per_day": null,
-        "lifetime_visits": 314,
-        "new_users": 0,
-        "returning_users": 0,
-        "avg_session_min": null,
-        "mau": null,
-        "revenue": 0,
-        "note": "Nov 8 (unchanged from Nov 7): 7d avg playtime 7.0 min (+95.5%, tiny sample), DAU 0 (\u221285.4%), new/returning 0, total playtime daily avg 0.0146h (\u221278.2%). No active ads.",
-        "ad_spend": 40.37,
-        "ads": {
-          "spend_28d": 40.37,
-          "spend_7d": 0,
-          "impressions": 20337,
-          "ctr_pct": 1.4,
-          "clicks": 285,
-          "plays": 155,
-          "cost_per_play": 0.26,
-          "ad_playtime_h": 11.0,
-          "campaign": "Oct 18 completed ($16.03 / 6,644 impr / 1.8% CTR / 62 plays / $0.259 CPP); Oct 8 completed, 28d-window portion ($24.34 / 13,693 impr / 1.2% CTR / 93 plays / $0.262 CPP). 28d window totals $40.37."
-        },
-        "ads_7d": {
-          "spend": 0,
-          "impressions": null,
-          "ctr_pct": null,
-          "clicks": null,
-          "plays": null,
-          "cost_per_play": null,
-          "ad_playtime_h": null
-        },
-        "ads_playtime_per_play_min": 4.26
-      },
-      {
-        "name": "Infection",
-        "universe_id": 10520154400,
-        "avg_playtime_min": 6.8,
-        "avg_playtime_change_pct": null,
-        "dau": 1,
-        "dau_change_pct": null,
-        "sessions_per_day": null,
-        "lifetime_visits": null,
-        "new_users": 1,
-        "returning_users": 0,
-        "avg_session_min": null,
-        "mau": null,
-        "revenue": 0,
-        "ad_spend": 0,
-        "ads": null,
-        "ads_7d": null,
-        "note": "Nov 8 (unchanged from Nov 7): 7d avg playtime 6.8 min, DAU 1, new users 1, returning \u2014, total playtime daily avg 0.0706h. No ads."
-      },
-      {
-        "name": "Ghosts In The Graveyard - Insane Asylum",
-        "universe_id": 10308497838,
-        "avg_playtime_min": 1.9,
-        "avg_playtime_change_pct": 58.9,
-        "dau": 0,
-        "dau_change_pct": -12.5,
-        "sessions_per_day": null,
-        "lifetime_visits": 383,
-        "new_users": 0,
-        "returning_users": 0,
-        "avg_session_min": null,
-        "mau": null,
-        "revenue": 0,
-        "ad_spend": 0,
-        "ads": null,
-        "ads_7d": null,
-        "note": "Nov 8 (unchanged from Nov 7): 7d playtime 1.9 min (+58.9%), DAU 0 (\u221212.5%), new/returning 0, total playtime daily avg 0.00778h (+39%). 28d: playtime 2.8 min (\u221213%), DAU 0 (\u221296.8%). No ads."
-      }
-    ]
-  },
-  "roblox_ads": {
-    "source": "Roblox Ads Manager (manual)",
-    "period": "last 28 days",
-    "currency": "USD",
-    "total_spend_28d": 40.37,
-    "total_spend_7d": 0,
-    "as_of": "2026-11-08",
-    "note": "Nov 8: no active campaigns; last 7d empty. 28d: $40.37, 20.3k impr, 155 plays, 11.0h playtime (~4.3 min per ad play). Both Crash a Car campaigns completed. No campaigns for Infection or Ghosts. (28d spend fell from $52.10 on Nov 7 as older Oct 8 spend rolled out of the window.)"
+ "apple_ads": {
+  "as_of": "2026-10-26",
+  "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Dec 25 sign-in blocked",
+  "note": "Apple reports in UTC, ~3h delay. Dec 25, 2026 morning read failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read).",
+  "campaigns": [
+   {
+    "name": "LaneSync - US - Search",
+    "app_id": "6805914932",
+    "status": "Running",
+    "bid_strategy": "Maximize Conversions",
+    "target_cpa": 3.0,
+    "daily_budget": 90.0,
+    "placement": "US Search Results",
+    "last_7d": {
+     "spend": 107.69,
+     "impressions": 4109,
+     "taps": 109,
+     "ttr_pct": 2.65,
+     "installs": 38,
+     "tap_through_installs": 37,
+     "cpa": 2.83,
+     "cpt": 0.99,
+     "cpm": 26.21,
+     "cr_pct": 34.86
+    },
+    "lifetime": null,
+    "last_7d_spend": 107.69,
+    "last_7d_impressions": 4109
+   },
+   {
+    "name": "StrideLab - US - Search",
+    "app_id": "6819824551",
+    "status": "Running",
+    "bid_strategy": "Maximize Conversions",
+    "target_cpa": 3.0,
+    "daily_budget": 90.0,
+    "placement": "US Search Results",
+    "created": "2026-10-22",
+    "last_7d": {
+     "spend": 44.38,
+     "impressions": 2580,
+     "taps": 65,
+     "ttr_pct": 2.52,
+     "installs": 19,
+     "tap_through_installs": 18,
+     "cpa": 2.34,
+     "cpt": 0.68,
+     "cpm": 17.2,
+     "cr_pct": 29.23
+    },
+    "lifetime": null,
+    "last_7d_spend": 44.38,
+    "last_7d_impressions": 2580
+   }
+  ],
+  "period": "Last 7 days",
+  "totals_7d": {
+   "spend": 152.07,
+   "impressions": 6689,
+   "taps": 174,
+   "installs": 57,
+   "ttr_pct": 2.6,
+   "cpa": 2.67
   }
+ },
+ "roblox": {
+  "period": "last 7 days unavailable; figures below are Last 28 days",
+  "source": "manual (browser) Creator Engagement, read Dec 25, 2026 morning",
+  "as_of": "2026-12-25",
+  "games": [
+   {
+    "name": "Crash a Car",
+    "universe_id": 10769917513,
+    "avg_playtime_min": 0.267,
+    "avg_playtime_change_pct": -89.8,
+    "dau": 0,
+    "dau_change_pct": -75.0,
+    "sessions_per_day": null,
+    "lifetime_visits": 314,
+    "new_users": 0,
+    "returning_users": 0,
+    "avg_session_min": null,
+    "mau": null,
+    "revenue": 0,
+    "note": "Dec 25 morning: Last 7 days showed no data. Last 28 days (charts about Nov 26-Dec 22): average playtime 0.267 min, down 89.8%; DAU 0, down 75.0%. Overview said updated 12/13/2026 and 318 visits.",
+    "ad_spend": 0,
+    "ads": {
+     "spend_28d": 40.37,
+     "spend_7d": 0,
+     "impressions": 20337,
+     "ctr_pct": 1.4,
+     "clicks": 285,
+     "plays": 155,
+     "cost_per_play": 0.26,
+     "ad_playtime_h": 11.0,
+     "campaign": "Oct 18 completed ($16.03 / 6,644 impr / 1.8% CTR / 62 plays / $0.259 CPP); Oct 8 completed, 28d-window portion ($24.34 / 13,693 impr / 1.2% CTR / 93 plays / $0.262 CPP). 28d window totals $40.37."
+    },
+    "ads_7d": {
+     "spend": 0,
+     "impressions": null,
+     "ctr_pct": null,
+     "clicks": null,
+     "plays": null,
+     "cost_per_play": null,
+     "ad_playtime_h": null
+    },
+    "ads_playtime_per_play_min": 4.26
+   },
+   {
+    "name": "Infection",
+    "universe_id": 10520154400,
+    "avg_playtime_min": 0.0,
+    "avg_playtime_change_pct": null,
+    "dau": 0,
+    "dau_change_pct": null,
+    "sessions_per_day": null,
+    "lifetime_visits": null,
+    "new_users": 1,
+    "returning_users": 0,
+    "avg_session_min": null,
+    "mau": null,
+    "revenue": 0,
+    "ad_spend": 0,
+    "ads": null,
+    "ads_7d": null,
+    "note": "Dec 25 morning: Last 7 days showed no data. Last 28 days (charts about Nov 26-Dec 22): average playtime 0.0 min, DAU 0, no trend percent shown."
+   },
+   {
+    "name": "Ghosts In The Graveyard - Insane Asylum",
+    "universe_id": 10308497838,
+    "avg_playtime_min": 0.0,
+    "avg_playtime_change_pct": null,
+    "dau": 0,
+    "dau_change_pct": null,
+    "sessions_per_day": null,
+    "lifetime_visits": 383,
+    "new_users": 0,
+    "returning_users": 0,
+    "avg_session_min": null,
+    "mau": null,
+    "revenue": 0,
+    "ad_spend": 0,
+    "ads": null,
+    "ads_7d": null,
+    "note": "Dec 25 morning: Last 7 days showed no data. Last 28 days (charts about Nov 26-Dec 22): average playtime 0.0 min, DAU 0, no trend percent shown."
+   }
+  ]
+ },
+ "roblox_ads": {
+  "source": "Roblox Ads Manager (manual)",
+  "period": "last 28 days",
+  "currency": "USD",
+  "total_spend_28d": 0,
+  "total_spend_7d": 0,
+  "as_of": "2026-12-25",
+  "note": "Dec 25 morning: Ads Manager showed No campaigns. Amount spent, impressions, plays, and playtime were blank for Last 28 days, and the classic Ads Manager lifetime view also said No campaigns."
+ }
 }
