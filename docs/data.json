@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-26 07:53 EST",
+ "updated_at": "2026-12-26 07:58 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Saturday, 26-Dec-26 04:53:03 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Saturday, 26-Dec-26 04:58:08 PST."
  ],
  "meta": null,
  "asc": {
@@ -3138,7 +3138,7 @@
     "days": 76,
     "requests": 2,
     "cache_hits": 150,
-    "seconds": 1.15,
+    "seconds": 1.12,
     "latest_requested": "2026-12-25"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3217,8 +3217,8 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-12-18",
-      "end": "2026-12-24",
+      "start": "2026-12-19",
+      "end": "2026-12-25",
       "days": 7
      },
      "opt_in_rate_pct": null,
@@ -3231,32 +3231,17 @@
      "installs_7d": 0,
      "crashes_7d": 0,
      "funnel": {
-      "impressions": 524,
-      "page_views": 27,
-      "product_page_views": 24,
-      "taps": 27,
+      "impressions": 454,
+      "page_views": 24,
+      "product_page_views": 21,
+      "taps": 24,
       "downloads": 16,
       "first_time_downloads": 15,
       "redownloads": 1,
-      "impression_to_page_view_pct": 5.15,
-      "page_view_to_download_pct": 55.56
+      "impression_to_page_view_pct": 5.29,
+      "page_view_to_download_pct": 62.5
      },
      "daily": [
-      {
-       "date": "2026-12-18",
-       "sessions": null,
-       "active_devices": null,
-       "avg_session_sec": null,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": 70,
-       "page_views": 3,
-       "product_page_views": 3,
-       "downloads": 2,
-       "first_time_downloads": 2,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-12-19",
        "sessions": null,
@@ -3346,6 +3331,21 @@
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-25",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 2,
+       "first_time_downloads": 2,
+       "opt_in_rate_pct": null
       }
      ],
      "reports_found": [
@@ -3391,15 +3391,15 @@
      "access_type": "ONGOING",
      "stopped_due_to_inactivity": false,
      "window": {
-      "start": "2026-12-18",
-      "end": "2026-12-24",
+      "start": "2026-12-19",
+      "end": "2026-12-25",
       "days": 7
      },
      "opt_in_rate_pct": null,
-     "sessions_7d": 9,
-     "active_devices_latest": 1,
-     "avg_daily_active_devices": 1.0,
-     "avg_session_sec": 91.4,
+     "sessions_7d": null,
+     "active_devices_latest": null,
+     "avg_daily_active_devices": null,
+     "avg_session_sec": null,
      "retention": {
       "day1_pct": 14.3,
       "day7_pct": null,
@@ -3409,32 +3409,17 @@
      "installs_7d": 5,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 1025,
-      "page_views": 100,
-      "product_page_views": 86,
-      "taps": 36,
+      "impressions": 914,
+      "page_views": 80,
+      "product_page_views": 71,
+      "taps": 29,
       "downloads": 26,
       "first_time_downloads": 26,
       "redownloads": 0,
-      "impression_to_page_view_pct": 9.76,
-      "page_view_to_download_pct": 26.0
+      "impression_to_page_view_pct": 8.75,
+      "page_view_to_download_pct": 32.5
      },
      "daily": [
-      {
-       "date": "2026-12-18",
-       "sessions": 9,
-       "active_devices": 1,
-       "avg_session_sec": 91.4,
-       "deletions": null,
-       "installs": null,
-       "crashes": null,
-       "impressions": 111,
-       "page_views": 20,
-       "product_page_views": 15,
-       "downloads": 5,
-       "first_time_downloads": 5,
-       "opt_in_rate_pct": null
-      },
       {
        "date": "2026-12-19",
        "sessions": null,
@@ -3524,6 +3509,21 @@
        "downloads": 1,
        "first_time_downloads": 1,
        "opt_in_rate_pct": null
+      },
+      {
+       "date": "2026-12-25",
+       "sessions": null,
+       "active_devices": null,
+       "avg_session_sec": null,
+       "deletions": null,
+       "installs": null,
+       "crashes": null,
+       "impressions": null,
+       "page_views": null,
+       "product_page_views": null,
+       "downloads": 5,
+       "first_time_downloads": 5,
+       "opt_in_rate_pct": null
       }
      ],
      "reports_found": [
@@ -3581,14 +3581,14 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-26 08:53 AST",
+   "generated_at": "2026-12-26 08:58 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
  "apple_ads": {
   "as_of": "2026-10-26",
-  "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Dec 25 sign-in blocked",
-  "note": "Apple reports in UTC, ~3h delay. Dec 25, 2026 morning read failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read).",
+  "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Dec 26 sign-in blocked",
+  "note": "Apple reports in UTC, ~3h delay. Dec 26, 2026 morning read failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read).",
   "campaigns": [
    {
     "name": "LaneSync - US - Search",
@@ -3652,8 +3652,8 @@
  },
  "roblox": {
   "period": "last 7 days unavailable; figures below are Last 28 days",
-  "source": "manual (browser) Creator Engagement, read Dec 25, 2026 morning",
-  "as_of": "2026-12-25",
+  "source": "manual (browser) Creator Engagement, read Dec 26, 2026 morning",
+  "as_of": "2026-12-26",
   "games": [
    {
     "name": "Crash a Car",
@@ -3663,13 +3663,13 @@
     "dau": 0,
     "dau_change_pct": -75.0,
     "sessions_per_day": null,
-    "lifetime_visits": 314,
+    "lifetime_visits": 318,
     "new_users": 0,
     "returning_users": 0,
     "avg_session_min": null,
     "mau": null,
     "revenue": 0,
-    "note": "Dec 25 morning: Last 7 days showed no data. Last 28 days (charts about Nov 26-Dec 22): average playtime 0.267 min, down 89.8%; DAU 0, down 75.0%. Overview said updated 12/13/2026 and 318 visits.",
+    "note": "Dec 26 morning: Last 7 days showed no data. Last 28 days (charts Nov 28-Dec 24): average playtime 0.267 min, down 89.8%; DAU 0, down 75.0%. Overview said updated 12/13/2026 and 318 visits.",
     "ad_spend": 0,
     "ads": {
      "spend_28d": 40.37,
@@ -3702,8 +3702,8 @@
     "dau": 0,
     "dau_change_pct": null,
     "sessions_per_day": null,
-    "lifetime_visits": null,
-    "new_users": 1,
+    "lifetime_visits": 1132,
+    "new_users": 0,
     "returning_users": 0,
     "avg_session_min": null,
     "mau": null,
@@ -3711,7 +3711,7 @@
     "ad_spend": 0,
     "ads": null,
     "ads_7d": null,
-    "note": "Dec 25 morning: Last 7 days showed no data. Last 28 days (charts about Nov 26-Dec 22): average playtime 0.0 min, DAU 0, no trend percent shown.",
+    "note": "Dec 26 morning: Last 7 days showed no data. Last 28 days (charts Nov 28-Dec 24): average playtime 0.0 min, DAU 0, no trend percent shown. Overview said updated 12/13/2026 and 1,132 visits.",
     "ads_playtime_per_play_min": null,
     "icon": "icons/rbx_10520154400.png"
    },
@@ -3732,7 +3732,7 @@
     "ad_spend": 0,
     "ads": null,
     "ads_7d": null,
-    "note": "Dec 25 morning: Last 7 days showed no data. Last 28 days (charts about Nov 26-Dec 22): average playtime 0.0 min, DAU 0, no trend percent shown.",
+    "note": "Dec 26 morning: Last 7 days showed no data. Last 28 days (charts Nov 28-Dec 24): average playtime 0.0 min, DAU 0, no trend percent shown. Overview said updated 12/13/2026 and 383 visits.",
     "ads_playtime_per_play_min": null,
     "icon": "icons/rbx_10308497838.png"
    }
@@ -3744,7 +3744,7 @@
   "currency": "USD",
   "total_spend_28d": 0,
   "total_spend_7d": 0,
-  "as_of": "2026-12-25",
-  "note": "Dec 25 morning: Ads Manager showed No campaigns. Amount spent, impressions, plays, and playtime were blank for Last 28 days, and the classic Ads Manager lifetime view also said No campaigns."
+  "as_of": "2026-12-26",
+  "note": "Dec 26 morning: Ads Manager showed No campaigns for Last 7 days and Last 28 days. Amount spent, impressions, plays, and playtime were blank. The classic Ads Manager lifetime view also said No campaigns."
  }
 }
