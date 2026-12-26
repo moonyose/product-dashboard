@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-26 13:25 EST",
+ "updated_at": "2026-12-26 14:25 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Saturday, 26-Dec-26 10:25:25 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Saturday, 26-Dec-26 11:25:43 PST."
  ],
  "meta": null,
  "asc": {
@@ -3138,7 +3138,7 @@
     "days": 76,
     "requests": 2,
     "cache_hits": 150,
-    "seconds": 1.3,
+    "seconds": 1.05,
     "latest_requested": "2026-12-25"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3231,13 +3231,15 @@
      "installs_7d": 0,
      "crashes_7d": 0,
      "funnel": {
-      "impressions": null,
-      "page_views": null,
-      "product_page_views": null,
-      "taps": null,
+      "impressions": 491,
+      "page_views": 29,
+      "product_page_views": 26,
+      "taps": 28,
       "downloads": 16,
       "first_time_downloads": 15,
-      "redownloads": 1
+      "redownloads": 1,
+      "impression_to_page_view_pct": 5.91,
+      "page_view_to_download_pct": 51.72
      },
      "daily": [
       {
@@ -3248,9 +3250,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 68,
+       "page_views": 0,
+       "product_page_views": 0,
        "downloads": 1,
        "first_time_downloads": 1,
        "opt_in_rate_pct": null
@@ -3263,9 +3265,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 92,
+       "page_views": 6,
+       "product_page_views": 6,
        "downloads": 4,
        "first_time_downloads": 4,
        "opt_in_rate_pct": null
@@ -3278,9 +3280,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 76,
+       "page_views": 4,
+       "product_page_views": 3,
        "downloads": 1,
        "first_time_downloads": 1,
        "opt_in_rate_pct": null
@@ -3293,9 +3295,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 73,
+       "page_views": 6,
+       "product_page_views": 4,
        "downloads": 5,
        "first_time_downloads": 4,
        "opt_in_rate_pct": null
@@ -3308,9 +3310,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 93,
+       "page_views": 6,
+       "product_page_views": 6,
        "downloads": 3,
        "first_time_downloads": 3,
        "opt_in_rate_pct": null
@@ -3323,9 +3325,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 52,
+       "page_views": 2,
+       "product_page_views": 2,
        "downloads": 0,
        "first_time_downloads": 0,
        "opt_in_rate_pct": null
@@ -3338,9 +3340,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 37,
+       "page_views": 5,
+       "product_page_views": 5,
        "downloads": 2,
        "first_time_downloads": 2,
        "opt_in_rate_pct": null
@@ -3378,10 +3380,7 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
-     "kind_errors": [
-      "discovery: ReadTimeout: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=60)"
-     ]
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
     },
     "6819824551": {
      "id": "6819824551",
@@ -3410,15 +3409,15 @@
      "installs_7d": 5,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 914,
-      "page_views": 80,
-      "product_page_views": 71,
-      "taps": 29,
+      "impressions": 1096,
+      "page_views": 93,
+      "product_page_views": 83,
+      "taps": 37,
       "downloads": 26,
       "first_time_downloads": 26,
       "redownloads": 0,
-      "impression_to_page_view_pct": 8.75,
-      "page_view_to_download_pct": 32.5
+      "impression_to_page_view_pct": 8.49,
+      "page_view_to_download_pct": 27.96
      },
      "daily": [
       {
@@ -3519,9 +3518,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 182,
+       "page_views": 13,
+       "product_page_views": 12,
        "downloads": 5,
        "first_time_downloads": 5,
        "opt_in_rate_pct": null
@@ -3582,7 +3581,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-26 14:25 AST",
+   "generated_at": "2026-12-26 15:25 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
