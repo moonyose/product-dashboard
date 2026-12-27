@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27 12:48 EST",
+ "updated_at": "2026-12-27 13:26 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Sunday, 27-Dec-26 09:48:04 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Sunday, 27-Dec-26 10:26:31 PST."
  ],
  "meta": null,
  "asc": {
@@ -34,38 +34,6 @@
    }
   ],
   "sales": [
-   {
-    "date": "2026-12-19",
-    "apps": {
-     "6805914932": {
-      "downloads": 3,
-      "redownloads": 2,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6819824551": {
-      "downloads": 4,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     },
-     "6812496973": {
-      "downloads": 0,
-      "redownloads": 0,
-      "new_subs": 0,
-      "new_subs_paid": 0,
-      "new_subs_free": 0,
-      "renewals": 0,
-      "proceeds": 0.0
-     }
-    }
-   },
    {
     "date": "2026-12-20",
     "apps": {
@@ -257,6 +225,38 @@
       "proceeds": 0.0
      }
     }
+   },
+   {
+    "date": "2026-12-26",
+    "apps": {
+     "6805914932": {
+      "downloads": 2,
+      "redownloads": 0,
+      "new_subs": 1,
+      "new_subs_paid": 0,
+      "new_subs_free": 1,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6819824551": {
+      "downloads": 7,
+      "redownloads": 0,
+      "new_subs": 1,
+      "new_subs_paid": 0,
+      "new_subs_free": 1,
+      "renewals": 0,
+      "proceeds": 0.0
+     },
+     "6812496973": {
+      "downloads": 0,
+      "redownloads": 0,
+      "new_subs": 0,
+      "new_subs_paid": 0,
+      "new_subs_free": 0,
+      "renewals": 0,
+      "proceeds": 0.0
+     }
+    }
    }
   ],
   "reports": {
@@ -420,7 +420,7 @@
     "2026-12-23": "ok",
     "2026-12-24": "ok",
     "2026-12-25": "ok",
-    "2026-12-26": "pending"
+    "2026-12-26": "ok"
    },
    "event_report_days": [
     "2026-10-12",
@@ -492,8 +492,7 @@
     "2026-12-26"
    ],
    "pending_days": [
-    "2026-12-25",
-    "2026-12-26"
+    "2026-12-25"
    ],
    "installs": {
     "6805914932": {
@@ -575,7 +574,7 @@
       3,
       0,
       3,
-      null
+      2
      ],
      "redownloads": [
       0,
@@ -654,7 +653,7 @@
       0,
       0,
       1,
-      null
+      0
      ],
      "updates": [
       0,
@@ -733,10 +732,10 @@
       0,
       3,
       0,
-      null
+      2
      ],
      "launch": "2026-10-11",
-     "total_first_time": 346,
+     "total_first_time": 348,
      "total_redownloads": 83
     },
     "6819824551": {
@@ -818,7 +817,7 @@
       3,
       1,
       5,
-      null
+      7
      ],
      "redownloads": [
       0,
@@ -897,7 +896,7 @@
       1,
       0,
       4,
-      null
+      0
      ],
      "updates": [
       0,
@@ -976,10 +975,10 @@
       0,
       0,
       0,
-      null
+      0
      ],
      "launch": "2026-10-16",
-     "total_first_time": 500,
+     "total_first_time": 507,
      "total_redownloads": 27
     }
    },
@@ -993,9 +992,9 @@
     "F1"
    ],
    "product_types_seen": {
-    "1F": 846,
+    "1F": 855,
     "3F": 110,
-    "7F": 1603
+    "7F": 1605
    },
    "cohorts": [
     {
@@ -3212,7 +3211,7 @@
     "days": 77,
     "requests": 2,
     "cache_hits": 152,
-    "seconds": 1.14,
+    "seconds": 1.05,
     "latest_requested": "2026-12-26"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3221,8 +3220,8 @@
    "proceeds_usd": 171.72,
    "currency": "USD",
    "from": "2026-10-11",
-   "to": "2026-12-25",
-   "days": 76,
+   "to": "2026-12-26",
+   "days": 77,
    "apps": {
     "6805914932": {
      "name": "LaneSync",
@@ -3305,15 +3304,15 @@
      "installs_7d": 0,
      "crashes_7d": 0,
      "funnel": {
-      "impressions": 423,
-      "page_views": 29,
-      "product_page_views": 26,
-      "taps": 26,
+      "impressions": 504,
+      "page_views": 42,
+      "product_page_views": 37,
+      "taps": 31,
       "downloads": 18,
       "first_time_downloads": 17,
       "redownloads": 1,
-      "impression_to_page_view_pct": 6.86,
-      "page_view_to_download_pct": 58.62
+      "impression_to_page_view_pct": 8.33,
+      "page_view_to_download_pct": 40.48
      },
      "daily": [
       {
@@ -3414,9 +3413,9 @@
        "deletions": null,
        "installs": null,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 81,
+       "page_views": 13,
+       "product_page_views": 11,
        "downloads": 3,
        "first_time_downloads": 3,
        "opt_in_rate_pct": null
@@ -3479,15 +3478,15 @@
      "installs_7d": 5,
      "crashes_7d": null,
      "funnel": {
-      "impressions": 936,
-      "page_views": 83,
-      "product_page_views": 73,
-      "taps": 32,
+      "impressions": 1124,
+      "page_views": 97,
+      "product_page_views": 87,
+      "taps": 39,
       "downloads": 28,
       "first_time_downloads": 28,
       "redownloads": 0,
-      "impression_to_page_view_pct": 8.87,
-      "page_view_to_download_pct": 33.73
+      "impression_to_page_view_pct": 8.63,
+      "page_view_to_download_pct": 28.87
      },
      "daily": [
       {
@@ -3588,9 +3587,9 @@
        "deletions": 2,
        "installs": 5,
        "crashes": null,
-       "impressions": null,
-       "page_views": null,
-       "product_page_views": null,
+       "impressions": 188,
+       "page_views": 14,
+       "product_page_views": 14,
        "downloads": 6,
        "first_time_downloads": 6,
        "opt_in_rate_pct": null
@@ -3651,7 +3650,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-27 13:48 AST",
+   "generated_at": "2026-12-27 14:26 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
