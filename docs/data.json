@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29 15:31 EST",
+ "updated_at": "2026-12-29 16:32 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Tuesday, 29-Dec-26 12:31:31 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Tuesday, 29-Dec-26 13:32:06 PST."
  ],
  "meta": null,
  "asc": {
@@ -3411,11 +3411,10 @@
       "page_views": 47,
       "product_page_views": 42,
       "taps": 33,
-      "downloads": 20,
-      "first_time_downloads": 18,
-      "redownloads": 2,
-      "impression_to_page_view_pct": 10.35,
-      "page_view_to_download_pct": 38.3
+      "downloads": null,
+      "first_time_downloads": null,
+      "redownloads": null,
+      "impression_to_page_view_pct": 10.35
      },
      "daily": [
       {
@@ -3429,8 +3428,8 @@
        "impressions": 73,
        "page_views": 6,
        "product_page_views": 4,
-       "downloads": 5,
-       "first_time_downloads": 4,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -3444,8 +3443,8 @@
        "impressions": 93,
        "page_views": 6,
        "product_page_views": 6,
-       "downloads": 3,
-       "first_time_downloads": 3,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -3459,8 +3458,8 @@
        "impressions": 52,
        "page_views": 2,
        "product_page_views": 2,
-       "downloads": 0,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -3474,8 +3473,8 @@
        "impressions": 37,
        "page_views": 5,
        "product_page_views": 5,
-       "downloads": 2,
-       "first_time_downloads": 2,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -3489,8 +3488,8 @@
        "impressions": 81,
        "page_views": 13,
        "product_page_views": 11,
-       "downloads": 3,
-       "first_time_downloads": 3,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -3504,8 +3503,8 @@
        "impressions": 57,
        "page_views": 1,
        "product_page_views": 1,
-       "downloads": 1,
-       "first_time_downloads": 0,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       },
       {
@@ -3519,8 +3518,8 @@
        "impressions": 61,
        "page_views": 14,
        "product_page_views": 13,
-       "downloads": 6,
-       "first_time_downloads": 6,
+       "downloads": null,
+       "first_time_downloads": null,
        "opt_in_rate_pct": null
       }
      ],
@@ -3556,7 +3555,10 @@
        "category": "APP_USAGE"
       }
      ],
-     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices."
+     "opt_in_note": "Sessions, active devices, retention, crashes, and deletions include only users who opted in to share analytics with developers. Impressions, page views, and downloads count all devices.",
+     "kind_errors": [
+      "downloads: SSLError: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Max retries exceeded with url: /v1/analyticsReportInstances/bc709e98-41ad-44d6-89b4-b98e02c56e84/segments?limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))"
+     ]
     },
     "6819824551": {
      "id": "6819824551",
@@ -3753,7 +3755,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-29 16:31 AST",
+   "generated_at": "2026-12-29 17:32 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
