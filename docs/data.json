@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30 07:50 EST",
+ "updated_at": "2026-12-30 07:55 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Wednesday, 30-Dec-26 04:50:22 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Wednesday, 30-Dec-26 04:55:23 PST."
  ],
  "meta": null,
  "asc": {
@@ -3324,7 +3324,7 @@
     "days": 80,
     "requests": 2,
     "cache_hits": 158,
-    "seconds": 1.13,
+    "seconds": 3.49,
     "latest_requested": "2026-12-29"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3763,14 +3763,14 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-30 08:50 AST",
+   "generated_at": "2026-12-30 08:55 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
  "apple_ads": {
   "as_of": "2026-10-26",
-  "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Dec 29 sign-in blocked",
-  "note": "Apple reports in UTC, ~3h delay. Dec 29, 2026 morning read failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read).",
+  "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Dec 30 sign-in blocked",
+  "note": "Apple reports in UTC, ~3h delay. Dec 30, 2026 morning read failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read), and do not reflect the late-November pause or later campaign changes.",
   "campaigns": [
    {
     "name": "LaneSync - US - Search",
@@ -3834,8 +3834,8 @@
  },
  "roblox": {
   "period": "last 7 days unavailable; figures below are Last 28 days where shown",
-  "source": "manual (browser) Creator Engagement, read Dec 29, 2026 morning",
-  "as_of": "2026-12-29",
+  "source": "manual (browser) Creator Engagement, read Dec 30, 2026 morning",
+  "as_of": "2026-12-30",
   "games": [
    {
     "name": "Crash a Car",
@@ -3851,7 +3851,7 @@
     "avg_session_min": null,
     "mau": null,
     "revenue": 0,
-    "note": "Dec 29 morning: Last 7 days showed no data. Last 28 days (charts about Dec 1-Dec 27): average playtime 0.0 min, DAU 0, new users 0, returning users 0, total playtime 0.0 hours. No trend percent shown. Overview showed 318 visits. Dec 28 morning Last 28 days had shown average playtime 0.267 min.",
+    "note": "Dec 30 morning: Last 7 days showed no data. Last 28 days (charts about Dec 2-Dec 28): average playtime 0.0 min, DAU 0, new users 0, returning users 0, total playtime 0.0 hours. No trend percent shown. Overview showed 318 visits.",
     "ad_spend": 0,
     "ads": {
      "spend_28d": 40.37,
@@ -3893,7 +3893,7 @@
     "ad_spend": 0,
     "ads": null,
     "ads_7d": null,
-    "note": "Dec 29 morning: Last 7 days showed no data. Last 28 days (charts about Dec 1-Dec 27): average playtime 0.0 min, DAU 0, new users 0, returning users 0. No trend percent shown. Overview showed 1,132 visits.",
+    "note": "Dec 30 morning: Last 7 days showed no data. Last 28 days (charts about Dec 2-Dec 28): average playtime 0.0 min, DAU 0, new users 0, returning users 0. No trend percent shown. Overview showed 1,132 visits.",
     "ads_playtime_per_play_min": null,
     "icon": "icons/rbx_10520154400.png"
    },
@@ -3914,7 +3914,7 @@
     "ad_spend": 0,
     "ads": null,
     "ads_7d": null,
-    "note": "Dec 29 morning: Last 7 days and Last 28 days both showed no data for average playtime and DAU. No trend percent shown. Overview showed 383 visits. Dec 28 morning Last 28 days had shown average playtime 0.0 min and DAU 0.",
+    "note": "Dec 30 morning: Last 7 days and Last 28 days both showed no data for average playtime and DAU. No trend percent shown. Overview showed 383 visits. Dec 28 morning Last 28 days had shown average playtime 0.0 min and DAU 0.",
     "ads_playtime_per_play_min": null,
     "icon": "icons/rbx_10308497838.png"
    }
@@ -3926,7 +3926,7 @@
   "currency": "USD",
   "total_spend_28d": 0,
   "total_spend_7d": 0,
-  "as_of": "2026-12-29",
-  "note": "Dec 29 morning: Ads Manager showed No campaigns. Date range showed Last 28 days. Amount spent, impressions, plays, and playtime were blank (em dash), not zero. No CTR or cost per play."
+  "as_of": "2026-12-30",
+  "note": "Dec 30 morning: Ads Manager showed No campaigns. Date range showed Last 28 days. Amount spent, impressions, plays, and playtime were blank (em dash), not zero. No CTR or cost per play. Classic Manage ads, Lifetime, also showed No campaigns."
  }
 }
