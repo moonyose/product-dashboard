@@ -1,16 +1,16 @@
 {
  "apple_ads": {
   "as_of": "2026-10-26",
-  "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Dec 30 sign-in blocked",
-  "note": "Apple reports in UTC, ~3h delay. Dec 30, 2026 morning read failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read), and do not reflect the late-November pause or later campaign changes.",
+  "source": "manual (browser) app-ads.apple.com; last good read Oct 26, 2026; Dec 31 sign-in blocked",
+  "note": "Apple reports in UTC, ~3h delay. Dec 31, 2026 morning read failed: Apple Ads needs sign-in (redirected to idmsa.apple.com). Numbers below are from Oct 26, 2026 (last successful browser read), and do not reflect the late-November pause or later campaign changes.",
   "campaigns": [
    {
     "name": "LaneSync - US - Search",
     "app_id": "6805914932",
     "status": "Running",
     "bid_strategy": "Maximize Conversions",
-    "target_cpa": 3.0,
-    "daily_budget": 90.0,
+    "target_cpa": 3,
+    "daily_budget": 90,
     "placement": "US Search Results",
     "last_7d": {
      "spend": 107.69,
@@ -33,8 +33,8 @@
     "app_id": "6819824551",
     "status": "Running",
     "bid_strategy": "Maximize Conversions",
-    "target_cpa": 3.0,
-    "daily_budget": 90.0,
+    "target_cpa": 3,
+    "daily_budget": 90,
     "placement": "US Search Results",
     "created": "2026-10-22",
     "last_7d": {
@@ -66,13 +66,13 @@
  },
  "roblox": {
   "period": "last 7 days unavailable; figures below are Last 28 days where shown",
-  "source": "manual (browser) Creator Engagement, read Dec 30, 2026 morning",
-  "as_of": "2026-12-30",
+  "source": "manual (browser) Creator Engagement, read Dec 31, 2026 morning",
+  "as_of": "2026-12-31",
   "games": [
    {
     "name": "Crash a Car",
     "universe_id": 10769917513,
-    "avg_playtime_min": 0.0,
+    "avg_playtime_min": 0,
     "avg_playtime_change_pct": null,
     "dau": 0,
     "dau_change_pct": null,
@@ -83,7 +83,7 @@
     "avg_session_min": null,
     "mau": null,
     "revenue": 0,
-    "note": "Dec 30 morning: Last 7 days showed no data. Last 28 days (charts about Dec 2-Dec 28): average playtime 0.0 min, DAU 0, new users 0, returning users 0, total playtime 0.0 hours. No trend percent shown. Overview showed 318 visits.",
+    "note": "Dec 31 morning: Last 7 days showed no data. Last 28 days (charts about Dec 4-Dec 30): average playtime 0.0 min, DAU 0. No trend percent shown. Overview showed 318 visits. Some background analytics requests returned HTTP 403, though the page still rendered.",
     "ad_spend": 0,
     "ads": {
      "spend_28d": 40.37,
@@ -93,7 +93,7 @@
      "clicks": 285,
      "plays": 155,
      "cost_per_play": 0.26,
-     "ad_playtime_h": 11.0,
+     "ad_playtime_h": 11,
      "campaign": "Oct 18 completed ($16.03 / 6,644 impr / 1.8% CTR / 62 plays / $0.259 CPP); Oct 8 completed, 28d-window portion ($24.34 / 13,693 impr / 1.2% CTR / 93 plays / $0.262 CPP). 28d window totals $40.37."
     },
     "ads_7d": {
@@ -110,7 +110,7 @@
    {
     "name": "Infection",
     "universe_id": 10520154400,
-    "avg_playtime_min": 0.0,
+    "avg_playtime_min": 0,
     "avg_playtime_change_pct": null,
     "dau": 0,
     "dau_change_pct": null,
@@ -124,7 +124,7 @@
     "ad_spend": 0,
     "ads": null,
     "ads_7d": null,
-    "note": "Dec 30 morning: Last 7 days showed no data. Last 28 days (charts about Dec 2-Dec 28): average playtime 0.0 min, DAU 0, new users 0, returning users 0. No trend percent shown. Overview showed 1,132 visits."
+    "note": "Dec 31 morning: Last 7 days showed no data. Last 28 days (charts about Dec 4-Dec 30): average playtime 0.0 min, DAU 0. No trend percent shown. Overview showed 1,132 visits."
    },
    {
     "name": "Ghosts In The Graveyard - Insane Asylum",
@@ -143,7 +143,7 @@
     "ad_spend": 0,
     "ads": null,
     "ads_7d": null,
-    "note": "Dec 30 morning: Last 7 days and Last 28 days both showed no data for average playtime and DAU. No trend percent shown. Overview showed 383 visits. Dec 28 morning Last 28 days had shown average playtime 0.0 min and DAU 0."
+    "note": "Dec 31 morning: Last 7 days and Last 28 days both showed no data for average playtime and DAU. No trend percent shown. Overview showed 383 visits."
    }
   ]
  },
@@ -153,7 +153,7 @@
   "currency": "USD",
   "total_spend_28d": 0,
   "total_spend_7d": 0,
-  "as_of": "2026-12-30",
-  "note": "Dec 30 morning: Ads Manager showed No campaigns. Date range showed Last 28 days. Amount spent, impressions, plays, and playtime were blank (em dash), not zero. No CTR or cost per play. Classic Manage ads, Lifetime, also showed No campaigns."
+  "as_of": "2026-12-31",
+  "note": "Dec 31 morning: Ads Manager showed No campaigns. Date range showed Last 28 days. Amount spent, impressions, plays, and playtime were blank (em dash), not zero. No CTR or cost per play."
  }
 }
