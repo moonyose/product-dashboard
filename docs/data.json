@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01 12:52 EST",
+ "updated_at": "2027-01-01 13:34 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Friday, 01-Jan-27 09:52:31 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Friday, 01-Jan-27 10:34:18 PST."
  ],
  "meta": null,
  "asc": {
@@ -3406,7 +3406,7 @@
     "days": 82,
     "requests": 1,
     "cache_hits": 163,
-    "seconds": 0.49,
+    "seconds": 0.57,
     "latest_requested": "2026-12-31"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
@@ -3845,7 +3845,7 @@
      "error": null
     }
    },
-   "generated_at": "2027-01-01 13:52 AST",
+   "generated_at": "2027-01-01 14:34 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
