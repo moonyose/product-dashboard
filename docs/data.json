@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31 22:28 EST",
+ "updated_at": "2027-01-01 07:52 EST",
  "errors": [
-  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Thursday, 31-Dec-26 19:28:39 PST."
+  "meta: Error validating access token: Session has expired on Monday, 14-Dec-26 07:50:20 PST. The current time is Friday, 01-Jan-27 04:52:48 PST."
  ],
  "meta": null,
  "asc": {
@@ -262,7 +262,7 @@
   "reports": {
    "range": [
     "2026-10-11",
-    "2026-12-30"
+    "2026-12-31"
    ],
    "dates": [
     "2026-10-11",
@@ -345,7 +345,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "sales_status": {
     "2026-10-11": "ok",
@@ -428,7 +429,8 @@
     "2026-12-27": "ok",
     "2026-12-28": "ok",
     "2026-12-29": "ok",
-    "2026-12-30": "ok"
+    "2026-12-30": "ok",
+    "2026-12-31": "pending"
    },
    "event_report_days": [
     "2026-10-12",
@@ -503,7 +505,9 @@
     "2026-12-29",
     "2026-12-30"
    ],
-   "pending_days": [],
+   "pending_days": [
+    "2026-12-31"
+   ],
    "installs": {
     "6805914932": {
      "name": "LaneSync",
@@ -588,7 +592,8 @@
       3,
       3,
       2,
-      2
+      2,
+      null
      ],
      "redownloads": [
       0,
@@ -671,7 +676,8 @@
       2,
       1,
       2,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -754,7 +760,8 @@
       0,
       0,
       0,
-      1
+      1,
+      null
      ],
      "launch": "2026-10-11",
      "total_first_time": 358,
@@ -843,7 +850,8 @@
       7,
       8,
       7,
-      2
+      2,
+      null
      ],
      "redownloads": [
       0,
@@ -926,7 +934,8 @@
       0,
       0,
       0,
-      0
+      0,
+      null
      ],
      "updates": [
       0,
@@ -1009,7 +1018,8 @@
       0,
       0,
       0,
-      0
+      0,
+      null
      ],
      "launch": "2026-10-16",
      "total_first_time": 531,
@@ -3393,11 +3403,11 @@
     }
    },
    "stats": {
-    "days": 81,
-    "requests": 0,
+    "days": 82,
+    "requests": 2,
     "cache_hits": 162,
-    "seconds": 0.03,
-    "latest_requested": "2026-12-30"
+    "seconds": 1.19,
+    "latest_requested": "2026-12-31"
    },
    "notes": "Installs = first-time downloads (product types 1F/1/1T/F1/1E*); re-downloads (3F) and updates (7F) separate. 404 for the 2 most recent days = not published yet (retried next run); older 404 = no activity. Expected first charge = trial start + offer duration (estimate; assumes auto-renew on)."
   },
@@ -3835,7 +3845,7 @@
      "error": null
     }
    },
-   "generated_at": "2026-12-31 23:28 AST",
+   "generated_at": "2027-01-01 08:52 AST",
    "disclaimer": "App Analytics usage, crashes, and retention only count users who opted in to sharing analytics with developers. Low-volume days may be blank because Apple omits rows with fewer than five users."
   }
  },
